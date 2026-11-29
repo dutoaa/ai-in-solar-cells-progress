@@ -1,19 +1,19 @@
 {
-  "key_insight": "Diffusion generation expands ABX₃ perovskite chemistry and structural diversity, but does not establish enrichment in candidates near the 1.4 eV bandgap target.",
-  "engineering_relevance": "The workflow could broaden photovoltaic absorber screening, provided generated candidates pass topology, relaxation and electronic-property checks.",
+  "key_insight": "Diffusion generation expands ABX₃ perovskite chemistry and structural diversity, but reliable bandgap-targeted discovery requires topology checks and property validation.",
+  "engineering_relevance": "The workflow could broaden candidate screening for solar-cell absorbers, but predicted bandgaps alone do not establish photovoltaic suitability.",
   "method": [
-    "Generate candidate ABX₃ crystals with a pretrained diffusion model.",
+    "Generate candidate ABX₃ structures with a pretrained diffusion model.",
     "Filter for three-dimensional corner-sharing perovskite connectivity.",
-    "Evaluate ALIGNN-predicted bandgaps and perform first-principles checks on six structures."
+    "Evaluate bandgaps with MP-trained ALIGNN and check six structures using first-principles calculations."
   ],
-  "evidence_signal": "The generated target-window fraction was 8.2% versus 7.3% for the Materials Project reference; ALIGNN performed well on a formula-grouped random split but failed to beat a constant baseline on a severe B-site-disjoint test.",
-  "watch_item": "Different MatterGen and ALIGNN label sources prevent a target-enrichment claim, while relaxation can change topology and calculated gaps can differ appreciably from predictions.",
+  "evidence_signal": "Generated candidates show 8.2% in the target bandgap window versus 7.3% for the Materials Project reference, but differing label sources prevent establishing target-condition enrichment.",
+  "watch_item": "ALIGNN fails to outperform a constant baseline on a severe B-site-disjoint test, and relaxation can change structural classification and reveal bandgap discrepancies.",
   "hashtags": [
     "#MaterialsDiscovery",
     "#Perovskites",
     "#DiffusionModels",
     "#BandgapEngineering",
-    "#Photovoltaics"
+    "#SolarCellMaterials"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Diffusion-Based Generative Screening of ABX$_3$ Perovskite Compositions for Bandgap-Targeted Materials Discovery",
   "paper_date": "2026-10-31",
   "paper_category": "Materials Discovery",
-  "generated_at": "2026-11-06T18:43:43",
+  "generated_at": "2026-11-29T19:45:48",
   "generator": "openai"
 }
