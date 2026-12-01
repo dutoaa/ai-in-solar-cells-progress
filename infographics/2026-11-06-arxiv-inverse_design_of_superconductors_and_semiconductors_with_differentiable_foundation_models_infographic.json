@@ -1,19 +1,19 @@
 {
-  "key_insight": "Differentiable foundation models enable joint optimization of crystal composition and structure to design semiconductors with target band gaps for photovoltaic absorbers.",
-  "engineering_relevance": "The approach could accelerate solar-cell absorber discovery by searching chemical compositions and crystal structures together rather than screening fixed candidates.",
+  "key_insight": "Differentiable foundation models enable joint optimization of crystal composition and structure, producing candidate photovoltaic absorbers with band gaps near a 1.34 eV target.",
+  "engineering_relevance": "This approach could accelerate solar-cell absorber discovery by optimizing electronic properties alongside an energy-based stability penalty.",
   "method": [
-    "Extend a pretrained EquiformerV3 model to continuous species weights and site occupancies without fractional-data retraining.",
-    "Use property gradients and a learned energy penalty to jointly update composition, atom count, positions, and lattice vectors.",
-    "Validate absorber candidates with SCAN calculations and assess finite-temperature stability using machine-learned potentials."
+    "DEFEAT lets a pretrained EquiformerV3 model accept continuous species weights and site occupancies without fractional-data retraining.",
+    "Property-model gradients and a learned energy penalty jointly update composition, atom count, atomic positions, and lattice vectors.",
+    "Validate candidate band gaps and stability with SCAN calculations and assess temperature-dependent competition using quasiharmonic free energies."
   ],
-  "evidence_signal": "SCAN calculations confirmed ten novel crystal structures with band gaps within 20% of a 1.34 eV target on their respective raw or empirically corrected scales, all within 70 meV/atom of the DFT hull.",
-  "watch_item": "Training-functional band-gap bias propagates into designs unless corrected in the objective; target gaps alone do not establish solar-cell performance.",
+  "evidence_signal": "SCAN calculations confirmed ten novel crystal structures with band gaps within 20% of 1.34 eV on their respective raw or empirically corrected scales, all within 70 meV/atom of the DFT hull.",
+  "watch_item": "Training-functional band-gap errors propagate into designs unless corrected in the objective; these computational candidates are not demonstrated solar cells.",
   "hashtags": [
     "#AIForMaterials",
     "#InverseDesign",
-    "#Photovoltaics",
+    "#SolarCellMaterials",
     "#DifferentiableModels",
-    "#MaterialsDiscovery"
+    "#ComputationalMaterials"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Inverse design of superconductors and semiconductors with differentiable foundation models",
   "paper_date": "2026-11-06",
   "paper_category": "Materials Discovery",
-  "generated_at": "2026-11-29T19:45:27",
+  "generated_at": "2026-12-01T00:46:40",
   "generator": "openai"
 }

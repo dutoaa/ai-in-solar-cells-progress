@@ -1,58 +1,5 @@
 [
   {
-    "id": "2026-10-31-arxiv-evidence_grounded_large_language_models_guide_perovskite_solar_cell_design_and_optimizatio",
-    "arxiv_id": "2611.00633v2",
-    "date": "2026-10-31",
-    "title": "Evidence-grounded large language models guide perovskite solar cell design and optimization",
-    "authors": "YanKai Chen, Zhi Wan, ZiHao Li, Tao Jing",
-    "abstract": "Using large language models to interpret experimental evidence, design discriminating experiments and formulate well-supported mechanistic explanations remains a central challenge in materials research. Here we establish PSM-Bench, an 800-question benchmark developed by perovskite researchers to evaluate scientific reasoning in perovskite photovoltaics. We also introduce OpenPerov, an expert-informed language-model framework that learns from expert-calibrated evidence records reconstructed from 4,035 training articles; these records link experimental strategies, controls and observations to mechanistic interpretations. Structured-evidence adaptation outperformed conventional question-answer training, and OpenPerov Flash ranked first among 13 closed-book systems. OpenPerov Pro raised Scientific Mastery further, from 87.6 to 89.1, by revising selected passages with retrieved evidence. On questions derived from subsequent studies, both models also outscored expert-authored answers. In an experimental test of self-assembled monolayer design, OpenPerov selected a K analogue that outperformed the Na analogue preferred by experts. Devices incorporating the selected contact reached a power conversion efficiency of 27.05% and retained 96.74% of their initial efficiency after 1,000 h of dark thermal ageing at 85 $^\\circ$C. These results show that reconstructed scientific reasoning provides an effective basis for building domain models that interpret experiments and inform materials design.",
-    "category": "Device Optimization",
-    "source": "arXiv",
-    "published": "2026-10-31T04:57:32Z",
-    "updated": "2026-11-03T07:46:21Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.00633v2"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.00633v2"
-      }
-    ],
-    "score": 76,
-    "infographic": {
-      "key_insight": "Evidence-grounded language models guided perovskite contact design, selecting a K analogue that outperformed the expert-preferred Na analogue.",
-      "engineering_relevance": "Devices using the selected contact achieved 27.05% power conversion efficiency and retained 96.74% of initial efficiency after 1,000 hours of dark thermal ageing at 85°C.",
-      "method": [
-        "Train OpenPerov on expert-calibrated evidence records reconstructed from 4,035 articles.",
-        "Link experimental strategies, controls and observations to mechanistic interpretations.",
-        "Refine selected responses with retrieved evidence and experimentally test a contact-design recommendation."
-      ],
-      "evidence_signal": "On the 800-question PSM-Bench, OpenPerov Flash ranked first among 13 closed-book systems; retrieval-assisted OpenPerov Pro increased Scientific Mastery from 87.6 to 89.1.",
-      "watch_item": "The reported device validation concerns one contact-design comparison, and dark thermal ageing does not establish durability under illuminated operating conditions.",
-      "hashtags": [
-        "#PerovskiteSolarCells",
-        "#EvidenceGroundedAI",
-        "#MaterialsInformatics",
-        "#DeviceOptimization",
-        "#ScientificReasoning"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-10-31-arxiv-evidence_grounded_large_language_models_guide_perovskite_solar_cell_design_and_optimizatio",
-      "paper_title": "Evidence-grounded large language models guide perovskite solar cell design and optimization",
-      "paper_date": "2026-10-31",
-      "paper_category": "Device Optimization",
-      "generated_at": "2026-11-29T19:44:59",
-      "generator": "openai"
-    }
-  },
-  {
     "id": "2026-11-13-arxiv-enrichment_oriented_virtual_screening_of_perovskite_solar_cells_through_reinforcement_lear",
     "arxiv_id": "2611.18043v2",
     "date": "2026-11-13",
@@ -79,21 +26,21 @@
     ],
     "score": 73,
     "infographic": {
-      "key_insight": "Surrogate-guided reinforcement learning enriched perovskite solar-cell shortlists near high-performing measured devices, without demonstrating improved fabricated cells.",
-      "engineering_relevance": "The framework could help prioritize device recipes for fabrication across a combinatorial space of compositions, layers, and processing choices.",
+      "key_insight": "Surrogate-guided reinforcement learning enriches perovskite solar-cell recipe shortlists near high-performing measured devices, rather than demonstrating new experimental performance.",
+      "engineering_relevance": "The framework could help prioritize recipes for fabrication across a combinatorial space of absorber compositions, device layers, and processing choices.",
       "method": [
-        "Generate recipes using reinforcement learning guided by a frozen TabPFN surrogate.",
-        "Assess neighborhood support against 890 measured reference devices.",
-        "Compare three learned policies with six baselines using 3,000 surrogate evaluations per run."
+        "Use a frozen TabPFN surrogate to guide recipe generation.",
+        "Compare three learned policies with six baselines using 3,000 surrogate evaluations per run.",
+        "Assess neighborhood support against 890 measured reference devices."
       ],
-      "evidence_signal": "Five-fold evaluation on 1,846 devices raised mean PCE from 19.68% to 23.74% through top-ten selection; top-100 supported hit rates were 23–24% for PPO/RPPO versus 2.9% for Pure Random and 10% for the strongest baselines.",
-      "watch_item": "Weak neighborhood support limits interpretation: only 11.7% of 9,000 recipes matched a composition family at similarity 0.90, and experimental performance, seed robustness, and matched-budget advantage remain unestablished.",
+      "evidence_signal": "In top-100 shortlists, PPO and recurrent PPO achieve neighborhood-supported hit rates of 23% and 24%, versus 2.9% for Pure Random and 10% for the strongest baselines on this metric.",
+      "watch_item": "Support is similarity-sensitive: composition-family matches fall from 65.4% at 0.80 similarity to 11.7% at 0.90; experimental gains, seed robustness, and matched-budget advantage remain unproven.",
       "hashtags": [
         "#PerovskiteSolarCells",
         "#ReinforcementLearning",
         "#VirtualScreening",
         "#MaterialsDiscovery",
-        "#TabPFN"
+        "#AIForScience"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,7 +48,7 @@
       "paper_title": "Enrichment-Oriented Virtual Screening of Perovskite Solar Cells through Reinforcement Learning",
       "paper_date": "2026-11-13",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-11-29T19:45:02",
+      "generated_at": "2026-12-01T00:44:10",
       "generator": "openai"
     }
   },
@@ -134,20 +81,20 @@
     "score": 72,
     "infographic": {
       "key_insight": "Hierarchical multipoint anchoring strengthens buried interfaces in inverted perovskite solar cells, improving efficiency and resistance to thermal-cycling damage.",
-      "engineering_relevance": "Engineering more robust transparent-conductor/SAM interfaces offers a route to mitigating stress-driven adhesion failure during temperature fluctuations.",
+      "engineering_relevance": "Engineering the transparent-conductive-oxide/SAM interface offers a route to reduce stress-driven adhesion failure during temperature fluctuations.",
       "method": [
         "Pretreat transparent conductive oxides with a homometallic halide to guide ordered self-assembled monolayer (SAM) formation.",
-        "Increase surface hydroxyl density to enable multipoint anchoring dominated by metal–oxygen coordination.",
-        "Use cooperative chloride-induced hydrogen bonding to reinforce interfacial anchoring."
+        "Increase surface hydroxyl species to strengthen metal–oxygen coordination.",
+        "Add cooperative chloride-induced hydrogen bonding for robust multipoint anchoring."
       ],
-      "evidence_signal": "Devices reached 27.3% efficiency (26.9% certified) and retained 94% of initial efficiency after 400 temperature cycles between −40 and 85 °C under ISOS-T-3 testing.",
-      "watch_item": "The abstract does not establish whether these gains persist in large-area modules or under combined outdoor stresses.",
+      "evidence_signal": "Devices achieved 27.3% efficiency (26.9% certified) and retained 94% of initial efficiency after 400 cycles between −40 and 85 °C under ISOS-T-3 testing.",
+      "watch_item": "The abstract does not establish whether these gains translate to large-area manufacturing or long-term outdoor operation.",
       "hashtags": [
         "#PerovskiteSolarCells",
         "#InterfaceEngineering",
         "#ThermalCycling",
-        "#PhotovoltaicReliability",
-        "#SolarEnergy"
+        "#Photovoltaics",
+        "#DeviceReliability"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -155,7 +102,7 @@
       "paper_title": "Hierarchical interfacial anchoring for durable perovskite solar cells",
       "paper_date": "2026-11-10",
       "paper_category": "Device Optimization",
-      "generated_at": "2026-11-29T19:45:05",
+      "generated_at": "2026-12-01T00:44:13",
       "generator": "openai"
     }
   },
@@ -187,15 +134,15 @@
     ],
     "score": 70,
     "infographic": {
-      "key_insight": "1-acetylpiperazine (PX) couples crystallization control with annealing-induced interface passivation to improve lead-free tin perovskite solar cells.",
-      "engineering_relevance": "A single additive addresses both film growth and interfacial defects, offering a route toward more efficient and stable lead-free photovoltaics.",
+      "key_insight": "1-acetylpiperazine (PX) dynamically couples crystallization control with interface passivation to improve lead-free tin-based perovskite solar cells.",
+      "engineering_relevance": "A single additive could address both film formation and interfacial defects, supporting more efficient and stable lead-free photovoltaics.",
       "method": [
         "Coordinate PX carbonyl groups with Sn²⁺ to stabilize precursor complexes and control crystal growth.",
-        "Anneal films to induce PX transformation, suggested to produce amidinium-functionalized species.",
+        "Anneal films to induce PX transformation into proposed amidinium-functionalized species.",
         "Passivate surface A-site vacancies to suppress nonradiative recombination."
       ],
       "evidence_signal": "The abstract reports 15.18% power conversion efficiency and retention of 94.1% of initial efficiency after 500 hours of continuous illumination.",
-      "watch_item": "The proposed amidinium-forming transformation remains tentative, and the abstract does not specify illumination-test conditions or scalability.",
+      "watch_item": "The proposed amidinium-forming transformation needs confirmation, and illumination-test conditions are not specified in the abstract.",
       "hashtags": [
         "#TinPerovskites",
         "#LeadFreePhotovoltaics",
@@ -209,7 +156,7 @@
       "paper_title": "Dynamic Molecular Transformation Mediated Crystallization Regulation and Interface Passivation in Tin Based Perovskite Solar Cells",
       "paper_date": "2026-11-07",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:07",
+      "generated_at": "2026-12-01T00:44:16",
       "generator": "openai"
     }
   },
@@ -238,23 +185,23 @@
         "url": "https://arxiv.org/pdf/2611.33913v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "PerovAgent autonomously searches ligands for halide perovskite nanocrystals while turning recurring chemical observations into testable design principles.",
-      "engineering_relevance": "The framework could guide surface-ligand selection for perovskite optoelectronics, though the abstract reports no solar-cell device performance.",
+      "key_insight": "PerovAgent autonomously designs ligands for halide perovskite nanocrystals while turning its search observations into statistically testable chemical design principles.",
+      "engineering_relevance": "The framework could guide surface-passivation ligand development for perovskite optoelectronics, though solar-cell performance was not evaluated in the abstract.",
       "method": [
-        "Coordinate LLM-driven reasoning with atomistic model construction and machine-learned interatomic potentials.",
-        "Adaptively optimize ligand binding energies on CsPbBr3 surfaces.",
-        "Statistically test proposed design principles and examine a recurrent principle with density functional theory."
+        "Coordinate LLM-driven scientific reasoning with atomistic model construction.",
+        "Evaluate ligand binding using machine-learned interatomic potentials.",
+        "Statistically test proposed design principles and audit potential confounding."
       ],
-      "evidence_signal": "Across 10 independent campaigns, 19 of 35 principles received prospective support, seven of those also passed a confound audit, and DFT reproduced the predicted alkynyl-phosphonate energetic preference.",
-      "watch_item": "Improved computed binding energies do not establish experimental ligand performance or solar-cell efficiency gains.",
+      "evidence_signal": "Across 10 independent CsPbBr3 surface campaigns, binding-energy objectives improved; 19 of 35 principles received prospective support, seven also passed the confound audit, and DFT reproduced an alkynyl-phosphonate energetic preference.",
+      "watch_item": "Improved computed binding does not establish device performance, and most proposed principles did not pass both prospective validation and confound auditing.",
       "hashtags": [
-        "#PerovskiteNanocrystals",
+        "#Perovskites",
         "#AutonomousDiscovery",
-        "#AIForMaterials",
+        "#AIForScience",
         "#LigandDesign",
-        "#ComputationalChemistry"
+        "#SurfacePassivation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -262,7 +209,60 @@
       "paper_title": "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals",
       "paper_date": "2026-11-25",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:10",
+      "generated_at": "2026-12-01T00:44:20",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-27-arxiv-matextractbench_an_entity_conditioned_document_level_parameter_extraction_benchmark_for_ma",
+    "arxiv_id": "2611.37366v1",
+    "date": "2026-11-27",
+    "title": "MatExtractBench: An Entity-Conditioned Document-Level Parameter Extraction Benchmark for Materials Science Literature",
+    "authors": "Jian He, Yao Lu, Xin Cheng, Chenxiao Liu, Tianyi Jiang, Feng Xu",
+    "abstract": "Materials science literature provides valuable information on material composition, experimental conditions, and performance properties. However, structured parameter extraction remains challenging due to dispersed evidence and complex associations between material instances and experimental conditions. To address these challenges, this study introduces MatExtractBench, an entity-conditioned document-level parameter extraction benchmark covering nanozymes and perovskite solar cells (PSCs). Given predefined target material instances and parameter schemas, the benchmark evaluates structured parameter recovery using a RagFlow-based paper-level isolated workflow, in which each nanozyme paper is processed individually, while the main article and supplementary materials of each PSC paper form a single evidence group. After extracting and saving predictions for all target instances, the corresponding knowledge-base content is removed. Experiments evaluate locally deployed models and two API-based models across four extraction configurations. The main workflow achieves cross-model mean F1 scores of 21.64% and 26.85% on the nanozyme and PSC datasets, respectively, outperforming cumulative-knowledge-base retrieval by 14.22 and 25.09 percentage points. Qwen-Max achieves the highest F1 scores of 36.86% and 52.45%, respectively. These findings highlight the importance of evidence organization and input conditions for reliable materials parameter extraction. MatExtractBench provides a unified benchmark for instance-aligned, field-level evaluation across heterogeneous materials literature.",
+    "category": "Perovskite Solar Cells",
+    "source": "arXiv",
+    "published": "2026-11-27T12:41:45Z",
+    "updated": "2026-11-27T12:41:45Z",
+    "primary_category": "cs.CE",
+    "categories": [
+      "cs.CE"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.37366v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.37366v1"
+      }
+    ],
+    "score": 60,
+    "infographic": {
+      "key_insight": "MatExtractBench shows that isolating each paper’s evidence improves AI extraction of material-specific parameters from perovskite solar cell literature.",
+      "engineering_relevance": "More reliable links between material instances, experimental conditions, and performance could support structured solar-cell research databases.",
+      "method": [
+        "Extract predefined parameters for specified material instances.",
+        "Use RagFlow to group each PSC article with its supplementary materials.",
+        "Save predictions, then remove the evidence group before processing the next paper."
+      ],
+      "evidence_signal": "Across evaluated models, the main workflow achieved 26.85% mean F1 on PSCs, outperforming cumulative-knowledge-base retrieval by 25.09 percentage points; Qwen-Max reached 52.45% F1.",
+      "watch_item": "Even the best PSC extraction F1 leaves substantial errors, so recovered parameters require validation before engineering use.",
+      "hashtags": [
+        "#PerovskiteSolarCells",
+        "#MaterialsInformatics",
+        "#InformationExtraction",
+        "#RetrievalAugmentedGeneration",
+        "#MatExtractBench"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-27-arxiv-matextractbench_an_entity_conditioned_document_level_parameter_extraction_benchmark_for_ma",
+      "paper_title": "MatExtractBench: An Entity-Conditioned Document-Level Parameter Extraction Benchmark for Materials Science Literature",
+      "paper_date": "2026-11-27",
+      "paper_category": "Perovskite Solar Cells",
+      "generated_at": "2026-12-01T00:44:37",
       "generator": "openai"
     }
   },
@@ -294,21 +294,21 @@
     ],
     "score": 59,
     "infographic": {
-      "key_insight": "Interpretable machine learning can diagnose six degradation mechanisms in simulated lead-free solar cells from temperature- and illumination-dependent open-circuit voltage measurements.",
-      "engineering_relevance": "The approach supports post-fabrication fault diagnosis, while replacing Spiro-OMeTAD with CuI raises simulated efficiency from 19.6% to 21.6%, mainly through improved fill factor.",
+      "key_insight": "Machine learning identifies degradation mechanisms in simulated lead-free RbSn₀.₅Ge₀.₅I₃ solar cells, but reliable predictions depend on representative training data.",
+      "engineering_relevance": "Replacing Spiro-OMeTAD with CuI raises simulated efficiency from 19.6% to 21.6%, mainly through improved fill factor.",
       "method": [
-        "Generate approximately 42,000 SCAPS-1D simulations of RbSn₀.₅Ge₀.₅I₃ solar cells.",
-        "Evaluate forward surrogate models using factorial-grid and Latin hypercube sampling.",
-        "Train a multi-label classifier to identify degradation mechanisms from voltage measurements."
+        "Generate approximately 42,000 SCAPS-1D device simulations.",
+        "Compare forward-performance surrogates trained on factorial grids and Latin hypercube samples.",
+        "Classify six degradation mechanisms from temperature- and illumination-dependent open-circuit voltage."
       ],
-      "evidence_signal": "Diagnosis achieves macro F1 = 0.938 versus 0.687 for a calibrated physics-rule baseline; XGBoost R² falls from 0.9997 on held-out grid points to 0.58 on independently sampled devices, but reaches 0.995 with Latin hypercube training.",
-      "watch_item": "Results are simulation-based, and the diagnostic classifier does not generalize to mechanism combinations absent from training.",
+      "evidence_signal": "The diagnostic classifier achieves macro F₁ = 0.938 versus 0.687 for physics rules; forward-model R² falls from 0.9997 on held-out grid points to 0.58 on independent devices, recovering to 0.995 with Latin hypercube training.",
+      "watch_item": "Diagnosis is simulation-based and fails to generalize to mechanism combinations absent from training.",
       "hashtags": [
-        "#LeadFreeSolarCells",
-        "#InterpretableAI",
-        "#DegradationDiagnosis",
+        "#LeadFreePerovskites",
+        "#SolarCells",
+        "#MachineLearning",
         "#DeviceSimulation",
-        "#SamplingDesign"
+        "#DegradationDiagnosis"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -316,7 +316,113 @@
       "paper_title": "Interpretable machine learning diagnosis of degradation mechanisms in lead-free $RbSn_{0.5}Ge_{0.5}I_{3}$ solar cells from temperature- and illumination-dependent electrical measurements",
       "paper_date": "2026-11-12",
       "paper_category": "Device Optimization",
-      "generated_at": "2026-11-29T19:45:13",
+      "generated_at": "2026-12-01T00:44:39",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-26-arxiv-interpretable_reinforcement_learning_for_industrial_park_energy_management_with_heterogene",
+    "arxiv_id": "2611.35562v1",
+    "date": "2026-11-26",
+    "title": "Interpretable Reinforcement Learning for Industrial Park Energy Management with Heterogeneous Batteries under Demand Response",
+    "authors": "Meng Yuan, Tinghui Yan, Zhezhuang Xu",
+    "abstract": "Industrial park dispatch must balance demand response (DR) revenue with office comfort, electric vehicle (EV) departure requirements and battery ageing. Neural policies complicate constraint enforcement and operator inspection. In this work, we propose an interpretable constrained deep reinforcement learning (DRL) method for industrial parks with photovoltaic generation and heterogeneous batteries. A deep deterministic policy gradient (DDPG) agent with dual-ascent multipliers, termed DDPG-Lag, optimises net operating profit with chemistry-specific ageing costs. Its policy is distilled into shallow decision trees using physics-informed features. A residual tree controls heating, ventilation and air conditioning through a model-predicted comfort projection. Battery dispatch is determined by DDPG-Lag, and its trees provide readable policy summaries. Case studies with outdoor temperature forecast errors and uncertain EV departures show that the proposed method achieves 0.04 h of average comfort violations and 98% departure compliance, with a 9.5% cost reduction relative to a rule-based strategy. Relative to fixed-penalty DRL, comfort and departure violations are reduced by 99.9% and 72.7% to 95.4%, respectively.",
+    "category": "AI solar cells",
+    "source": "arXiv",
+    "published": "2026-11-26T05:15:34Z",
+    "updated": "2026-11-26T05:15:34Z",
+    "primary_category": "eess.SY",
+    "categories": [
+      "eess.SY"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.35562v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.35562v1"
+      }
+    ],
+    "score": 55,
+    "infographic": {
+      "key_insight": "Interpretable constrained reinforcement learning coordinates photovoltaic-powered industrial park operations while balancing energy costs, occupant comfort, EV readiness and battery ageing.",
+      "engineering_relevance": "The approach supports inspectable energy management for industrial parks with heterogeneous batteries and demand response commitments.",
+      "method": [
+        "Train a DDPG-Lag agent with dual-ascent constraint multipliers and chemistry-specific battery ageing costs.",
+        "Distil the policy into shallow decision trees using physics-informed features.",
+        "Use a residual tree with model-predicted comfort projection for HVAC; retain DDPG-Lag for battery dispatch, with trees as readable summaries."
+      ],
+      "evidence_signal": "Case studies with temperature forecast errors and uncertain EV departures report 0.04 h average comfort violations, 98% departure compliance and 9.5% lower costs than a rule-based strategy.",
+      "watch_item": "Battery dispatch remains controlled by the neural agent, so its decision-tree summaries do not make the full controller inherently interpretable.",
+      "hashtags": [
+        "#ReinforcementLearning",
+        "#EnergyManagement",
+        "#Photovoltaics",
+        "#BatteryStorage",
+        "#DemandResponse"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-26-arxiv-interpretable_reinforcement_learning_for_industrial_park_energy_management_with_heterogene",
+      "paper_title": "Interpretable Reinforcement Learning for Industrial Park Energy Management with Heterogeneous Batteries under Demand Response",
+      "paper_date": "2026-11-26",
+      "paper_category": "AI solar cells",
+      "generated_at": "2026-12-01T00:44:42",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-26-arxiv-plasmon_phonon_coupling_from_frequency_dependent_density_functional_perturbation_theory",
+    "arxiv_id": "2611.36308v1",
+    "date": "2026-11-26",
+    "title": "Plasmon-phonon coupling from frequency-dependent density-functional perturbation theory",
+    "authors": "Guglielmo Marchese, Cyrus E. Dreyer, Massimiliano Stengel",
+    "abstract": "While doped semiconductors are a pillar of modern technology, their theoretical characterization remains challenging. Standing between the insulating and metallic asymptotic regimes, the intermediate doping regime--whose manipulation underlies applications ranging from transistors and solar cells to light-emitting diodes--lies beyond the reach of standard approximations. In particular, the electronic density and the lattice cannot be regarded as uncoupled systems, and hybrid excitations characterize the low-doping spectrum where the plasma frequency is on the order of the lattice vibration frequencies. In this scenario, the response functions of the doped crystal and their frequency dependence must in general be retained, or their neglect justified, to capture the interplay of coupled excitations. We present an efficient first-principles procedure to describe plasmon-phonon coupling at long wavelength ($\\mathbf q\\to0$) based on Legendre transformations, which recasts the interaction as a frequency-dependent eigenvalue problem. Exploiting recent advances in Time-Dependent Density Functional Perturbation Theory (TD-DFPT) methods, we verify the generalized acoustic sum rule, which expresses momentum conservation, achieving its verification in metals at finite complex frequency with the recently developed traveling pseudopotential correction. We further present a fast interpolation procedure to calculate entire spectra at arbitrary doping with benchmarked accuracy. We validate our approach against experimental data for BaSnO$_3$, a perovskite transparent conductor, finding good agreement with the infrared dielectric function and with the plasma frequency measured at known carrier density.",
+    "category": "Perovskite Solar Cells",
+    "source": "arXiv",
+    "published": "2026-11-26T16:05:16Z",
+    "updated": "2026-11-26T16:05:16Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.36308v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.36308v1"
+      }
+    ],
+    "score": 53,
+    "infographic": {
+      "key_insight": "Frequency-dependent first-principles modeling captures coupled plasmon–phonon excitations in doped semiconductors when electronic and lattice frequencies overlap.",
+      "engineering_relevance": "The approach can support optical-response modeling of doped transparent conductors relevant to solar-cell electrodes, rather than directly predicting solar-cell efficiency.",
+      "method": [
+        "Use Legendre transformations to formulate long-wavelength coupling as a frequency-dependent eigenvalue problem.",
+        "Apply time-dependent density-functional perturbation theory with a traveling pseudopotential correction to verify momentum conservation.",
+        "Interpolate excitation spectra efficiently across carrier doping levels."
+      ],
+      "evidence_signal": "For the perovskite transparent conductor BaSnO₃, predictions agree well with experimental infrared dielectric response and plasma frequency at known carrier density, while spectral interpolation achieves benchmarked accuracy.",
+      "watch_item": "The formulation targets the long-wavelength limit; accuracy at finite wavevectors or for photovoltaic absorber materials is not established by the abstract.",
+      "hashtags": [
+        "#PlasmonPhononCoupling",
+        "#TDDFPT",
+        "#DopedSemiconductors",
+        "#TransparentConductors",
+        "#BaSnO3"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-26-arxiv-plasmon_phonon_coupling_from_frequency_dependent_density_functional_perturbation_theory",
+      "paper_title": "Plasmon-phonon coupling from frequency-dependent density-functional perturbation theory",
+      "paper_date": "2026-11-26",
+      "paper_category": "Perovskite Solar Cells",
+      "generated_at": "2026-12-01T00:45:09",
       "generator": "openai"
     }
   },
@@ -347,15 +453,15 @@
     ],
     "score": 53,
     "infographic": {
-      "key_insight": "CdS/CdTe solar cells show persistent performance losses 18 months after neutron irradiation, with partial recovery during annealing but fill-factor degradation after prolonged treatment.",
-      "engineering_relevance": "Radiation-tolerant CdTe space photovoltaics require coordinated optimization of the substrate, absorber, and contacts rather than photocurrent recovery alone.",
+      "key_insight": "CdS/CdTe solar cells show persistent performance losses after neutron irradiation, while mild illuminated annealing provides partial recovery before prolonged treatment degrades fill factor.",
+      "engineering_relevance": "Radiation-tolerant CdTe space photovoltaics require coordinated optimization of the glass substrate, absorber, contacts, and recovery conditions.",
       "method": [
         "Irradiated cells in a 90 kW TRIGA reactor for 10–150 min at nominal neutron fluences of 3.3 × 10^14–5.0 × 10^15 n/cm².",
         "Characterized devices and co-irradiated FTO-coated glass after 18 months of storage.",
         "Evaluated post-irradiation annealing at 70 °C under one-sun illumination."
       ],
-      "evidence_signal": "FTO-coated glass transmittance at 500 nm fell from 80% to 50% after 60 min of irradiation; annealed cells reached their highest efficiency after 4 h before prolonged treatment degraded fill factor.",
-      "watch_item": "The defect mechanisms remain unresolved, and measurements after 18 months do not establish immediate post-irradiation behavior or in-orbit performance.",
+      "evidence_signal": "FTO-coated glass transmittance at 500 nm fell from 80% to 50% after 60 min of irradiation; annealed cells reached their highest efficiency after 4 h, with longer treatment substantially degrading fill factor.",
+      "watch_item": "Delayed characterization does not resolve immediate radiation damage, and the proposed defect mechanisms require further validation.",
       "hashtags": [
         "#CdTeSolarCells",
         "#NeutronIrradiation",
@@ -369,7 +475,7 @@
       "paper_title": "Persistent Neutron Irradiation Effects and Partial Recovery in Thin-Film CdS/CdTe Solar Cells",
       "paper_date": "2026-11-21",
       "paper_category": "Device Optimization",
-      "generated_at": "2026-11-29T19:45:16",
+      "generated_at": "2026-12-01T00:45:12",
       "generator": "openai"
     }
   },
@@ -400,21 +506,21 @@
     ],
     "score": 52,
     "infographic": {
-      "key_insight": "Solution-phase ligand exchange enables thicker AgBiS2 near-infrared absorbers with efficient charge extraction, supporting 24.0%-efficient four-terminal perovskite tandems.",
-      "engineering_relevance": "One-step deposition of passivated AgBiS2 nanocrystals offers a scalable route to stable near-infrared sub-cells for thin-film tandem photovoltaics.",
+      "key_insight": "Solution-phase ligand exchange enables thicker AgBiS2 nanocrystal absorbers with efficient charge extraction, unlocking their potential as near-infrared sub-cells in tandem photovoltaics.",
+      "engineering_relevance": "One-step deposition of passivated AgBiS2 nanocrystals offers a route toward scalable tandem solar cells with improved near-infrared harvesting.",
       "method": [
         "Model tandem performance using the experimental AgBiS2 absorption spectrum.",
-        "Use solution-phase ligand exchange to passivate nanocrystals and enable thicker films.",
-        "Integrate AgBiS2 with visible-absorbing lead-halide perovskite sub-cells."
+        "Use solution-phase ligand exchange to enable an order-of-magnitude increase in absorber thickness.",
+        "Integrate AgBiS2 with lead-halide perovskite sub-cells in four-terminal and monolithic tandems."
       ],
-      "evidence_signal": "The abstract reports 24.0% four-terminal tandem efficiency, voltage addition in monolithic tandems, and >90% efficiency retention after three months in dry air without encapsulation; triple-junction efficiencies >47.5% are modeled, not demonstrated.",
-      "watch_item": "Practical deployment still requires validating carrier transport in thicker films and durability under operating conditions beyond dry-air storage.",
+      "evidence_signal": "The study reports 24.0% four-terminal tandem efficiency, voltage addition in monolithic tandems, and >90% efficiency retention after three months in dry air without encapsulation; triple-junction efficiencies exceeding 47.5% are modeled, not demonstrated.",
+      "watch_item": "Dry-air storage stability does not establish durability under illumination, humidity, or outdoor operating conditions.",
       "hashtags": [
         "#AgBiS2",
         "#TandemPhotovoltaics",
         "#PerovskiteSolarCells",
-        "#NanocrystalSolarCells",
-        "#NearInfraredAbsorbers"
+        "#Nanocrystals",
+        "#NearInfrared"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -422,60 +528,7 @@
       "paper_title": "AgBiS2 near-infrared absorbers for thin film tandem photovoltaics",
       "paper_date": "2026-11-01",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:19",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-23-arxiv-strain_induced_tetragonal_to_cubic_transition_in_mapbi_3_from_machine_learned_molecular_dy",
-    "arxiv_id": "2611.30348v1",
-    "date": "2026-11-23",
-    "title": "Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics",
-    "authors": "Daan Holleman, Luuk Klein Nagelvoort, Monica Morales-Masis, Linn Leppert",
-    "abstract": "Metal-halide perovskites are promising photovoltaic absorbers whose optoelectronic properties are highly tunable. Epitaxial strain offers a route to stabilize desirable phases, tune band gaps, and reduce energetic disorder, but rational strain engineering requires predictive models. Static, zero-temperature \"strained-bulk\" density functional theory (DFT) calculations, successful for oxide perovskites, neglect the dynamic disorder and anharmonicity that govern halide perovskites at ambient temperature. Here, we show that molecular dynamics (MD) based on machine-learned force fields trained on-the-fly on DFT reproduces the structural and optoelectronic response of methylammonium (MA) lead iodide (MAPbI$_3$) to epitaxial strain at 300 K. We simulate bulk and free-standing slab models across experimentally accessible biaxial strains by locking the in-plane lattice vectors in nanosecond-long simulations. We predict a tetragonal-to-cubic transition at $\\sim$0.5% tensile strain, marked by $c/a = 1$ and the loss of the $a^0a^0c^-$ tilting pattern, in agreement with experiments on epitaxial MAPbI$_3$ films on KCl. MA cations retain preferential orientations in the strain-induced cubic phase, unlike in its temperature-induced counterpart. Bulk and slab models yield consistent trends, with surface effects decaying within a few octahedral layers. Band gaps computed as ensemble averages over MD snapshots blue-shift under tensile strain, consistent with experiment, whereas static calculations on averaged structures predict a red shift. Our study positions MD with constrained lattice vectors as a method for predicting finite-temperature strain phase diagrams and guiding the epitaxial design of perovskite absorbers.",
-    "category": "Perovskite Solar Cells",
-    "source": "arXiv",
-    "published": "2026-11-23T09:19:49Z",
-    "updated": "2026-11-23T09:19:49Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.30348v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.30348v1"
-      }
-    ],
-    "score": 51,
-    "infographic": {
-      "key_insight": "Machine-learned molecular dynamics predicts that about 0.5% biaxial tensile strain drives MAPbI₃ from tetragonal to cubic at 300 K while increasing its band gap.",
-      "engineering_relevance": "Finite-temperature strain modeling can guide epitaxial engineering of perovskite absorber phases and band gaps.",
-      "method": [
-        "Train machine-learned force fields on-the-fly using DFT.",
-        "Run nanosecond bulk and free-standing slab simulations with fixed in-plane lattice vectors.",
-        "Track structural changes and average band gaps over MD snapshots."
-      ],
-      "evidence_signal": "The predicted transition agrees with experiments on MAPbI₃ films on KCl, bulk and slab models show consistent trends, and ensemble-averaged band gaps reproduce the experimental tensile-strain blue shift.",
-      "watch_item": "Static averaged structures predict the opposite band-gap trend, so strain-design workflows must account for finite-temperature structural fluctuations.",
-      "hashtags": [
-        "#PerovskiteSolarCells",
-        "#MachineLearnedForceFields",
-        "#MolecularDynamics",
-        "#StrainEngineering",
-        "#ComputationalMaterials"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-23-arxiv-strain_induced_tetragonal_to_cubic_transition_in_mapbi_3_from_machine_learned_molecular_dy",
-      "paper_title": "Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics",
-      "paper_date": "2026-11-23",
-      "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:22",
+      "generated_at": "2026-12-01T00:45:33",
       "generator": "openai"
     }
   },
@@ -506,15 +559,15 @@
     ],
     "score": 50,
     "infographic": {
-      "key_insight": "A constraint-aware reinforcement learning controller reduces battery sizing needs for PV ramp-rate smoothing while maintaining grid-code compliance.",
-      "engineering_relevance": "Jointly considering battery sizing and control can reduce required storage power and energy capacity for grid-connected PV systems.",
+      "key_insight": "Constraint-aware reinforcement learning reduces battery sizing needs for PV ramp-rate smoothing while maintaining grid-code compliance.",
+      "engineering_relevance": "Joint battery sizing and controller design can reduce required storage power and energy capacity for grid-connected PV systems.",
       "method": [
         "Learn a causal state-feedback policy from historical PV data without deployment-time forecasts.",
         "Restrict actions to a feasibility interval incorporating ramp-rate, converter-power, and state-of-charge constraints.",
-        "Compare against a full-horizon input-convex neural network optimization benchmark."
+        "Use full-horizon input-convex neural network optimization as a noncausal sizing benchmark."
       ],
       "evidence_signal": "Across three real-world PV datasets at a 10%/min ramp-rate limit, CARL reduced peak battery power by 8.7–10.4% and energy capacity by 47.5–62.6% versus conventional ramp-rate control.",
-      "watch_item": "Performance under unseen PV conditions and practical battery degradation remains to be established beyond the reported dataset evaluation.",
+      "watch_item": "Performance under PV conditions beyond the three evaluated datasets requires further validation.",
       "hashtags": [
         "#SolarPV",
         "#BatteryStorage",
@@ -528,7 +581,7 @@
       "paper_title": "Battery Energy Storage Sizing in PV Ramp-Rate Smoothing using Constraint-Aware Reinforcement Learning-Based Controller",
       "paper_date": "2026-11-13",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:24",
+      "generated_at": "2026-12-01T00:45:39",
       "generator": "openai"
     }
   },
@@ -560,21 +613,21 @@
     ],
     "score": 50,
     "infographic": {
-      "key_insight": "Differentiable foundation models enable joint optimization of crystal composition and structure to design semiconductors with target band gaps for photovoltaic absorbers.",
-      "engineering_relevance": "The approach could accelerate solar-cell absorber discovery by searching chemical compositions and crystal structures together rather than screening fixed candidates.",
+      "key_insight": "Differentiable foundation models enable joint optimization of crystal composition and structure, producing candidate photovoltaic absorbers with band gaps near a 1.34 eV target.",
+      "engineering_relevance": "This approach could accelerate solar-cell absorber discovery by optimizing electronic properties alongside an energy-based stability penalty.",
       "method": [
-        "Extend a pretrained EquiformerV3 model to continuous species weights and site occupancies without fractional-data retraining.",
-        "Use property gradients and a learned energy penalty to jointly update composition, atom count, positions, and lattice vectors.",
-        "Validate absorber candidates with SCAN calculations and assess finite-temperature stability using machine-learned potentials."
+        "DEFEAT lets a pretrained EquiformerV3 model accept continuous species weights and site occupancies without fractional-data retraining.",
+        "Property-model gradients and a learned energy penalty jointly update composition, atom count, atomic positions, and lattice vectors.",
+        "Validate candidate band gaps and stability with SCAN calculations and assess temperature-dependent competition using quasiharmonic free energies."
       ],
-      "evidence_signal": "SCAN calculations confirmed ten novel crystal structures with band gaps within 20% of a 1.34 eV target on their respective raw or empirically corrected scales, all within 70 meV/atom of the DFT hull.",
-      "watch_item": "Training-functional band-gap bias propagates into designs unless corrected in the objective; target gaps alone do not establish solar-cell performance.",
+      "evidence_signal": "SCAN calculations confirmed ten novel crystal structures with band gaps within 20% of 1.34 eV on their respective raw or empirically corrected scales, all within 70 meV/atom of the DFT hull.",
+      "watch_item": "Training-functional band-gap errors propagate into designs unless corrected in the objective; these computational candidates are not demonstrated solar cells.",
       "hashtags": [
         "#AIForMaterials",
         "#InverseDesign",
-        "#Photovoltaics",
+        "#SolarCellMaterials",
         "#DifferentiableModels",
-        "#MaterialsDiscovery"
+        "#ComputationalMaterials"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -582,7 +635,114 @@
       "paper_title": "Inverse design of superconductors and semiconductors with differentiable foundation models",
       "paper_date": "2026-11-06",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-11-29T19:45:27",
+      "generated_at": "2026-12-01T00:46:40",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-26-arxiv-band_edges_and_d_levels_approaching_gw_accuracy_at_semilocal_cost",
+    "arxiv_id": "2611.35958v1",
+    "date": "2026-11-26",
+    "title": "Band edges and d levels approaching GW accuracy at semilocal cost",
+    "authors": "Ryo Nagai, Shigeru Iwase, Chikashi Shinagawa",
+    "abstract": "Band gaps and band-edge positions determine how a material absorbs light and exchanges charge, but accurate methods are prohibitively expensive for large, disordered or finite-temperature systems. We introduce a band correction from a simple physical model with few global parameters, none fitted to measured gaps. A screened spectral term, evaluated once after a self-consistent calculation with a semilocal exchange-correlation functional at integer occupation, shifts only one-electron levels and typically adds 20-40% to the cost of our meta-generalized-gradient base functional; a shell term corrects localized d levels. On several hundred solids excluded from the fits, corrected gaps are more accurate than those of the HSE06 hybrid, markedly so for wide gaps, and approach GW accuracy; surface ionization potentials are placed correctly on the vacuum scale. Applied directly to molecular-dynamics snapshots, our correction reproduces the measured room-temperature gaps of halide perovskites with a single protocol, extending this accuracy to large, disordered systems.",
+    "category": "Perovskite Solar Cells",
+    "source": "arXiv",
+    "published": "2026-11-26T11:47:55Z",
+    "updated": "2026-11-26T11:47:55Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.35958v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.35958v1"
+      }
+    ],
+    "score": 49,
+    "infographic": {
+      "key_insight": "A low-cost correction to semilocal electronic-structure calculations brings band gaps toward GW accuracy while improving band-edge positions and localized d levels.",
+      "engineering_relevance": "The approach could enable more accurate screening of perovskite absorbers and charge-transfer energetics in large, disordered, finite-temperature systems.",
+      "method": [
+        "Apply a screened spectral correction once after a self-consistent semilocal calculation at integer occupation.",
+        "Use a shell correction for localized d levels, with few global parameters and no fitting to measured gaps.",
+        "Apply the same protocol directly to molecular-dynamics snapshots of halide perovskites."
+      ],
+      "evidence_signal": "Across several hundred solids excluded from fitting, corrected gaps outperform HSE06 and approach GW accuracy; the method also reproduces measured room-temperature gaps of halide perovskites.",
+      "watch_item": "The reported 20–40% cost overhead is relative to the authors’ meta-GGA base functional, so performance and accuracy with other implementations require validation.",
+      "hashtags": [
+        "#PerovskiteSolarCells",
+        "#ElectronicStructure",
+        "#BandGapEngineering",
+        "#DensityFunctionalTheory",
+        "#ComputationalMaterials"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-26-arxiv-band_edges_and_d_levels_approaching_gw_accuracy_at_semilocal_cost",
+      "paper_title": "Band edges and d levels approaching GW accuracy at semilocal cost",
+      "paper_date": "2026-11-26",
+      "paper_category": "Perovskite Solar Cells",
+      "generated_at": "2026-12-01T00:46:43",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-23-arxiv-strain_induced_tetragonal_to_cubic_transition_in_mapbi_3_from_machine_learned_molecular_dy",
+    "arxiv_id": "2611.30348v1",
+    "date": "2026-11-23",
+    "title": "Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics",
+    "authors": "Daan Holleman, Luuk Klein Nagelvoort, Monica Morales-Masis, Linn Leppert",
+    "abstract": "Metal-halide perovskites are promising photovoltaic absorbers whose optoelectronic properties are highly tunable. Epitaxial strain offers a route to stabilize desirable phases, tune band gaps, and reduce energetic disorder, but rational strain engineering requires predictive models. Static, zero-temperature \"strained-bulk\" density functional theory (DFT) calculations, successful for oxide perovskites, neglect the dynamic disorder and anharmonicity that govern halide perovskites at ambient temperature. Here, we show that molecular dynamics (MD) based on machine-learned force fields trained on-the-fly on DFT reproduces the structural and optoelectronic response of methylammonium (MA) lead iodide (MAPbI$_3$) to epitaxial strain at 300 K. We simulate bulk and free-standing slab models across experimentally accessible biaxial strains by locking the in-plane lattice vectors in nanosecond-long simulations. We predict a tetragonal-to-cubic transition at $\\sim$0.5% tensile strain, marked by $c/a = 1$ and the loss of the $a^0a^0c^-$ tilting pattern, in agreement with experiments on epitaxial MAPbI$_3$ films on KCl. MA cations retain preferential orientations in the strain-induced cubic phase, unlike in its temperature-induced counterpart. Bulk and slab models yield consistent trends, with surface effects decaying within a few octahedral layers. Band gaps computed as ensemble averages over MD snapshots blue-shift under tensile strain, consistent with experiment, whereas static calculations on averaged structures predict a red shift. Our study positions MD with constrained lattice vectors as a method for predicting finite-temperature strain phase diagrams and guiding the epitaxial design of perovskite absorbers.",
+    "category": "Perovskite Solar Cells",
+    "source": "arXiv",
+    "published": "2026-11-23T09:19:49Z",
+    "updated": "2026-11-23T09:19:49Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.30348v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.30348v1"
+      }
+    ],
+    "score": 46,
+    "infographic": {
+      "key_insight": "Machine-learned molecular dynamics predicts that approximately 0.5% biaxial tensile strain drives MAPbI₃ from tetragonal to cubic at 300 K while increasing its ensemble-averaged band gap.",
+      "engineering_relevance": "Finite-temperature strain modeling can guide epitaxial design of perovskite solar absorbers where static calculations may predict the wrong band-gap trend.",
+      "method": [
+        "Train machine-learned force fields on-the-fly using DFT.",
+        "Run nanosecond-long bulk and free-standing slab simulations with fixed in-plane lattice vectors at 300 K.",
+        "Track lattice symmetry, octahedral tilts, molecular orientations, and band gaps averaged over MD snapshots."
+      ],
+      "evidence_signal": "The predicted transition agrees with experiments on MAPbI₃ films on KCl; bulk and slab models show consistent trends, and the predicted band-gap blue shift matches experiment.",
+      "watch_item": "Results concern MAPbI₃ at 300 K; transfer to other compositions, temperatures, or explicit substrate interfaces requires further validation.",
+      "hashtags": [
+        "#PerovskiteSolarCells",
+        "#MachineLearnedForceFields",
+        "#MolecularDynamics",
+        "#StrainEngineering",
+        "#ComputationalMaterials"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-23-arxiv-strain_induced_tetragonal_to_cubic_transition_in_mapbi_3_from_machine_learned_molecular_dy",
+      "paper_title": "Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics",
+      "paper_date": "2026-11-23",
+      "paper_category": "Perovskite Solar Cells",
+      "generated_at": "2026-12-01T00:46:49",
       "generator": "openai"
     }
   },
@@ -613,21 +773,21 @@
     ],
     "score": 46,
     "infographic": {
-      "key_insight": "Oxygen vacancy formation energies in binary main-group metal oxides are largely explained by crystal reduction potential and band gap, reflecting how readily cations accommodate electrons.",
-      "engineering_relevance": "The model can guide oxide screening from bulk properties alone for energy technologies, although the study does not directly evaluate solar-cell performance.",
+      "key_insight": "Oxygen vacancy formation energies in binary main-group metal oxides are largely explained by crystal reduction potential and band gap, linking defect energetics to cation reducibility.",
+      "engineering_relevance": "Bulk-property estimates could accelerate oxide screening for energy technologies, although this study does not directly evaluate solar-cell performance.",
       "method": [
         "Survey 39 binary oxide polymorphs using r²SCAN density functional theory.",
         "Use ShakeNBreak to locate reconstructed neutral oxygen-vacancy ground states.",
-        "Fit an interpretable model and retain its two dominant bulk-property descriptors."
+        "Fit an interpretable model using crystal reduction potential and band gap."
       ],
-      "evidence_signal": "Formation energies span 8 eV; the two-descriptor model achieves a held-out mean absolute error of 0.31 eV, outperforming the four-descriptor parent model.",
+      "evidence_signal": "Formation energies span 8 eV, and the two-descriptor model achieves a held-out mean absolute error of 0.31 eV.",
       "watch_item": "Predictions may be less reliable where vacancy electrons are accommodated through mechanisms other than cation reduction.",
       "hashtags": [
         "#OxygenVacancies",
-        "#MainGroupOxides",
+        "#MetalOxides",
         "#DensityFunctionalTheory",
         "#InterpretableModeling",
-        "#MaterialsScreening"
+        "#EnergyMaterials"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -635,7 +795,7 @@
       "paper_title": "Periodic Trends in Oxygen Vacancy Formation Energies Across Binary Main-Group Metal Oxides",
       "paper_date": "2026-11-11",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:30",
+      "generated_at": "2026-12-01T00:47:14",
       "generator": "openai"
     }
   },
@@ -667,21 +827,21 @@
     ],
     "score": 46,
     "infographic": {
-      "key_insight": "An analytical model links capacitance–frequency measurements to ionic relaxation and predicts the scan-rate window of maximum current–voltage hysteresis in perovskite solar cells.",
-      "engineering_relevance": "Routine impedance measurements could enable more efficient extraction of ionic transport parameters and assessment of device hysteresis without extensive numerical fitting.",
+      "key_insight": "An analytical model links capacitance–frequency transitions to ionic relaxation time and predicts the scan-rate window of maximum current–voltage hysteresis in perovskite solar cells.",
+      "engineering_relevance": "Routine impedance measurements could provide a computationally efficient route to quantify ion migration and anticipate hysteresis without extensive simulation or multi-parameter fitting.",
       "method": [
         "Model the transition from low-frequency ion-screened depletion capacitance to high-frequency geometric capacitance, including interlayer effects.",
-        "Relate the characteristic transition frequency to the ionic dielectric relaxation time.",
+        "Relate the characteristic transition frequency to ionic dielectric relaxation time.",
         "Connect capacitance–frequency behavior to scan-rate-dependent current–voltage hysteresis."
       ],
       "evidence_signal": "The abstract reports excellent agreement with drift–diffusion simulations across varied ionic and transport-layer parameters, plus experimental confirmation of the capacitance–hysteresis correlation.",
-      "watch_item": "Reliable parameter extraction requires accounting for interlayer effects; the abstract does not quantify experimental uncertainty or the model’s applicability limits.",
+      "watch_item": "Reliable extraction requires identifying the modeled capacitance transition and accounting for interlayer effects; the abstract does not quantify experimental uncertainty.",
       "hashtags": [
         "#PerovskiteSolarCells",
         "#IonMigration",
         "#ImpedanceSpectroscopy",
-        "#DeviceModeling",
-        "#Photovoltaics"
+        "#Hysteresis",
+        "#AnalyticalModeling"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -689,7 +849,7 @@
       "paper_title": "Analytical Framework Relating Capacitance-Frequency Measurements and Hysteresis in Perovskite Solar Cells",
       "paper_date": "2026-11-09",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:32",
+      "generated_at": "2026-12-01T00:47:23",
       "generator": "openai"
     }
   },
@@ -720,21 +880,21 @@
     ],
     "score": 46,
     "infographic": {
-      "key_insight": "A-site high-entropy disorder and tensile epitaxial strain jointly improve nickelate thin-film oxygen evolution activity, with enhanced structural stability relative to LaNiO3.",
-      "engineering_relevance": "The findings guide perovskite oxide electrocatalyst design for water electrolysis, rather than solar-cell or AI applications.",
+      "key_insight": "A-site high-entropy disorder and tensile strain jointly improve oxygen evolution activity in nickelate thin films, with enhanced degradation resistance relative to LaNiO3.",
+      "engineering_relevance": "This study informs perovskite oxide electrocatalyst design for water electrolysis, not solar cells or AI.",
       "method": [
-        "Study epitaxial (La0.2Pr0.2Nd0.2Sm0.2Eu0.2)NiO3 films under different strain conditions.",
-        "Probe defects, Ni valence, and electronic structure using structural characterization and X-ray absorption spectroscopy.",
-        "Combine first-principles calculations with electrochemical activity and degradation comparisons."
+        "Study epitaxial (La0.2Pr0.2Nd0.2Sm0.2Eu0.2)NiO3 films under different strains.",
+        "Probe defects, Ni valence, electronic structure, and OER performance.",
+        "Use first-principles calculations to interpret strain-dependent electronic changes."
       ],
-      "evidence_signal": "Tensile-strained films show earlier OER onset, stronger pre-catalytic Ni redox features, and higher activity than compressively strained films and representative single-A-site nickelates; the high-entropy material also resists structural degradation better than LaNiO3.",
-      "watch_item": "The abstract provides no quantitative activity or durability metrics, and scalability beyond epitaxial thin films remains unestablished.",
+      "evidence_signal": "Tensile-strained films show earlier OER onset and higher activity than compressively strained films and representative single-A-site nickelates; the high-entropy nickelate also better resists structural degradation than LaNiO3.",
+      "watch_item": "The abstract provides no quantitative activity gains or durability duration, and scalability beyond epitaxial thin films remains unestablished.",
       "hashtags": [
-        "#HighEntropyOxides",
         "#OxygenEvolution",
+        "#HighEntropyOxides",
         "#NickelateThinFilms",
         "#StrainEngineering",
-        "#WaterElectrolysis"
+        "#Electrocatalysis"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -742,60 +902,7 @@
       "paper_title": "High-Entropy A-Site Disorder Enhances Oxygen Evolution Reaction Activity and Stability in Nickelate Thin Films",
       "paper_date": "2026-11-02",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:35",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-24-arxiv-effects_of_yttrium_doping_on_proton_conductivity_in_ba_fe_co_zr_y_o_3_cathode_materials_fo",
-    "arxiv_id": "2611.33543v1",
-    "date": "2026-11-24",
-    "title": "Effects of Yttrium doping on Proton Conductivity in Ba(Fe, Co, Zr, Y)O$_{3-δ}$ Cathode Materials for Proton Ceramic Fuel Cells",
-    "authors": "Chiyoung Kim, Ryan Jacobs, Jun Meng, Jack H. Duffy, Kyle S. Brinkman, Yueh-Lin Lee",
-    "abstract": "Protonic ceramic fuel cells (PCFCs) offer efficient energy conversion at intermediate temperatures, but their performance is often constrained by sluggish oxygen reduction kinetics at the cathode. Triple conducting perovskite materials such as BaCo$_x$Fe$_y$Zr$_z$Y$_{1-x-y-z}$O$_{3-δ}$ (BCFZY) have shown promise as air electrodes. In this study, we investigated the impact of Y doping on proton conductivity by decoupling the effects on proton diffusivity and proton concentration. Using ab initio molecular dynamics (AIMD) simulations, we assessed proton tracer diffusivity across three compositions: BaCo$_{0.4}$Fe$_{0.4}$Zr$_{0.2}$O$_{3-δ}$ (BCFZ), BaCo$_{0.4}$Fe$_{0.4}$Zr$_{0.1}$Y$_{0.1}$O$_{3-δ}$ (BCFZY0.1) and BaCo$_{0.4}$Fe$_{0.4}$Y$_{0.2}$O$_{3-δ}$ (BCFY). Thermodynamic defect models incorporating hydration, oxidation, and hydride formation reactions are employed to estimate temperature-dependent proton concentrations. Our results suggest that increasing the Y content from BCFZ to BCFY increases proton diffusivity by 1.7% at 500 $^\\circ$C. Under PCFC operating gas conditions, proton concentration and proton conductivity are predicted to increase by 3.8% and 5.3%, respectively, at 500 $^\\circ$C. These increases are modest compared with the larger enhancements reported experimentally under reducing conditions, highlighting the importance of gas conditions in evaluating the effects of Y doping. Under low oxygen partial pressure conditions, we predict that the dominant proton transport mechanism shifts from hydroxyl groups (OH$_O^{\\bullet}$) to hydride species (H$_O^{\\bullet}$). This work provides mechanistic insight into proton transport in BCFZY cathodes and offers design principles for optimizing proton-conducting air electrodes in next-generation PCFCs.",
-    "category": "Perovskite Solar Cells",
-    "source": "arXiv",
-    "published": "2026-11-24T23:38:11Z",
-    "updated": "2026-11-24T23:38:11Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.33543v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.33543v1"
-      }
-    ],
-    "score": 45,
-    "infographic": {
-      "key_insight": "Replacing Zr with Y modestly improves predicted proton transport in BCFZY cathodes for protonic ceramic fuel cells, with gains strongly dependent on gas conditions.",
-      "engineering_relevance": "Cathode optimization should account for both dopant composition and operating atmosphere; this study concerns fuel cells, not solar cells.",
-      "method": [
-        "Use ab initio molecular dynamics to compare proton tracer diffusivity across BCFZ, BCFZY0.1, and BCFY.",
-        "Model proton concentrations using hydration, oxidation, and hydride-formation defect thermodynamics.",
-        "Separate diffusivity and concentration contributions to proton conductivity."
-      ],
-      "evidence_signal": "At 500 °C, changing from BCFZ to BCFY predicts increases of 1.7% in proton diffusivity, 3.8% in proton concentration, and 5.3% in proton conductivity under PCFC operating gas conditions.",
-      "watch_item": "These computational predictions require experimental validation under matched gas conditions, particularly the predicted shift from hydroxyl-mediated to hydride-mediated transport at low oxygen partial pressure.",
-      "hashtags": [
-        "#ProtonicCeramicFuelCells",
-        "#PerovskiteCathodes",
-        "#YttriumDoping",
-        "#ProtonTransport",
-        "#AbInitioMolecularDynamics"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-24-arxiv-effects_of_yttrium_doping_on_proton_conductivity_in_ba_fe_co_zr_y_o_3_cathode_materials_fo",
-      "paper_title": "Effects of Yttrium doping on Proton Conductivity in Ba(Fe, Co, Zr, Y)O$_{3-δ}$ Cathode Materials for Proton Ceramic Fuel Cells",
-      "paper_date": "2026-11-24",
-      "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:37",
+      "generated_at": "2026-12-01T00:47:27",
       "generator": "openai"
     }
   },
@@ -828,21 +935,21 @@
     ],
     "score": 44,
     "infographic": {
-      "key_insight": "DeepDOSReasoner predicts electronic and phonon density-of-states spectra from crystal structures while enforcing nonnegativity and total-state conservation.",
-      "engineering_relevance": "Millisecond spectral predictions could accelerate screening of photovoltaic and other functional materials before costly DFT calculations.",
+      "key_insight": "DeepDOSReasoner predicts electronic and phonon density-of-states spectra from atomic structures while enforcing nonnegativity and total-state conservation.",
+      "engineering_relevance": "Millisecond spectral predictions could accelerate materials screening, including photovoltaic chalcogenides, but do not directly establish solar-cell efficiency.",
       "method": [
         "Decode spectra using atom-to-energy source attention.",
         "Refine normalized spectra through learned continuity-equation transport.",
-        "Recover element-resolved contributions without direct supervision."
+        "Preserve nonnegative spectra and total-state counts by construction."
       ],
-      "evidence_signal": "The abstract reports the best accuracy across evaluated eDOS and phDOS metrics and new DFT validation of 8,106 uncharted materials, with 25 of the top 50 candidates confirmed to have valence-band gaps.",
-      "watch_item": "Valence-band-gap discovery does not establish solar-cell efficiency; photovoltaic suitability requires additional property predictions and experimental validation.",
+      "evidence_signal": "The abstract reports best accuracy across all evaluated eDOS and phDOS metrics and new DFT validation of 25 VB-gap materials among its top 50 candidates from an 8,106-material screen.",
+      "watch_item": "VB-gap discovery is not a device-performance test; photovoltaic suitability still requires optical, transport, stability, and experimental validation.",
       "hashtags": [
-        "#AIForMaterials",
         "#MaterialsDiscovery",
+        "#PhysicsInformedAI",
         "#DensityOfStates",
-        "#PhysicsGroundedAI",
-        "#Photovoltaics"
+        "#PhotovoltaicMaterials",
+        "#HighThroughputScreening"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -850,7 +957,7 @@
       "paper_title": "DeepDOSReasoner: Physics-Grounded Reasoning for Density-of-States Prediction and Materials Discovery",
       "paper_date": "2026-11-22",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-11-29T19:45:40",
+      "generated_at": "2026-12-01T00:47:34",
       "generator": "openai"
     }
   },
@@ -883,20 +990,20 @@
     "score": 44,
     "infographic": {
       "key_insight": "Humidity reshapes FAPbI₃ phase-transition pathways through competing water uptake by a layered metastable intermediate and the photo-inactive δ phase.",
-      "engineering_relevance": "Understanding moisture-dependent transitions could guide humidity control during perovskite film fabrication and moisture protection during solar-cell operation.",
+      "engineering_relevance": "Understanding moisture-dependent transitions could guide humidity control during perovskite fabrication and moisture protection during solar-cell operation.",
       "method": [
-        "Large-scale atomistic simulations using an ab initio machine-learned potential",
-        "Analysis of a layered metastable intermediate along the Burgers transition pathway",
-        "Comparison of water uptake by the intermediate and δ phase"
+        "Large-scale atomistic simulations using an ab initio machine-learned potential.",
+        "Identification of a layered metastable intermediate along the Burgers transition pathway.",
+        "Analysis of competing water uptake by the intermediate and δ phase."
       ],
-      "evidence_signal": "Simulations reproduce the experimentally observed rise in the δ-to-α transition temperature with increasing humidity.",
-      "watch_item": "The abstract reports no quantitative accuracy metrics or device-level validation, so manufacturing and lifetime benefits remain unproven.",
+      "evidence_signal": "Simulations reproduce the experimentally observed increase in the δ-to-α transition temperature with increasing humidity.",
+      "watch_item": "The abstract does not report quantitative prediction errors or device-level validation, so manufacturing implications remain to be tested.",
       "hashtags": [
         "#PerovskiteSolarCells",
         "#MachineLearnedPotentials",
+        "#AtomisticSimulation",
         "#PhaseTransitions",
-        "#MoistureStability",
-        "#ComputationalMaterials"
+        "#MoistureStability"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -904,7 +1011,7 @@
       "paper_title": "Humidity-modulated Ostwald Step Rule in $\\rm FAPbI_3$ Martensitic Transitions",
       "paper_date": "2026-11-12",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:43",
+      "generated_at": "2026-12-01T00:47:37",
       "generator": "openai"
     }
   },
@@ -935,21 +1042,21 @@
     ],
     "score": 44,
     "infographic": {
-      "key_insight": "MOTIF uses LLM-generated material taxonomies—not direct LLM predictions—to improve property prediction for unfamiliar chemistries.",
-      "engineering_relevance": "More robust predictions under chemistry shifts could support screening of new perovskite compositions for solar-cell development.",
+      "key_insight": "MOTIF improves materials property prediction under distribution shift by using LLMs to propose chemical taxonomies rather than predict numerical properties directly.",
+      "engineering_relevance": "The framework could improve screening of unfamiliar perovskite chemistries by making bandgap and solar-cell efficiency predictions more robust.",
       "method": [
-        "Generate candidate taxonomies that group materials into chemically meaningful environments.",
-        "Retain taxonomies that improve training-only pseudo-OOD validation, then select invariant features within each.",
-        "Combine taxonomy-specific predictions through gated aggregation."
+        "Generate candidate material taxonomies with LLMs.",
+        "Retain taxonomies that improve training-only pseudo-OOD validation.",
+        "Select invariant features within each taxonomy and combine predictions through gated aggregation."
       ],
-      "evidence_signal": "On 2D halide perovskites, mean OOD bandgap MAE fell from 0.122 to 0.111 eV; additional evaluations covered 3D perovskite solar-cell efficiencies and structure-split Matbench datasets.",
-      "watch_item": "Benefits depend on whether training-only pseudo-OOD validation captures future chemistry shifts; gains do not establish improved device performance.",
+      "evidence_signal": "On 2D halide perovskites, mean OOD bandgap MAE fell from 0.122 to 0.111 eV; frozen dev/test evaluation also showed smaller improvements, with transfer evaluated on 3D perovskite solar-cell efficiencies and Matbench datasets.",
+      "watch_item": "Taxonomy selection relies on training-derived distribution shifts, which may not represent the novel chemistries encountered in deployment.",
       "hashtags": [
-        "#MaterialsAI",
+        "#MaterialsInformatics",
         "#PerovskiteSolarCells",
         "#OODGeneralization",
-        "#InvariantFeatureSelection",
-        "#LargeLanguageModels"
+        "#LargeLanguageModels",
+        "#InvariantFeatureSelection"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -957,115 +1064,7 @@
       "paper_title": "MOTIF: LLM-Defined Material Taxonomies for OOD Property Prediction via Invariant Feature Selection",
       "paper_date": "2026-11-09",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-11-29T19:45:45",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-10-31-arxiv-diffusion_based_generative_screening_of_abx_3_perovskite_compositions_for_bandgap_targeted",
-    "arxiv_id": "2611.00766v1",
-    "date": "2026-10-31",
-    "title": "Diffusion-Based Generative Screening of ABX$_3$ Perovskite Compositions for Bandgap-Targeted Materials Discovery",
-    "authors": "Sunraj Patel, Krishanu Biswas",
-    "abstract": "Crystal-generation models can explore compositions and atomic arrangements beyond a fixed set of crystal prototypes, but their usefulness for a specific materials family depends on whether the generated structures retain the defining topology and whether their predicted properties remain reliable across the sampled chemistry. Here, a pretrained diffusion model is used to generate candidate ABX$_3$ perovskites and to examine their structural, chemical and electronic-property distributions. A connectivity-based filter distinguishes three-dimensional corner-sharing perovskites from structures that share the same nominal ABX$_3$ stoichiometry. The accepted set contains substantial B-site multiplicity, including ordered double-perovskite configurations that are inaccessible to the two-prototype substitution reference used here. The generated set is enriched in chloride-, bromide- and iodide-containing compositions relative to the Materials Project, while all generated B-site elements are already represented in that database. On the downstream MP-trained ALIGNN scale, the predicted bandgap distribution is shifted towards 1.4 eV, but the target-window fraction (8.2\\%) is close to the MP reference fraction (7.3\\%); the separate MatterGen and ALIGNN label sources prevent this comparison from establishing target-condition enrichment. An ALIGNN model performs well on a formula-grouped random test split but does not outperform a constant baseline on a deliberately severe B-site-disjoint test. First-principles calculations on six generated structures show that relaxation can alter structural classification and that predicted and calculated gaps can differ appreciably. These results identify both the chemical-space coverage offered by crystal diffusion and the structural and predictive checks needed before its outputs can be treated as materials candidates.",
-    "category": "Materials Discovery",
-    "source": "arXiv",
-    "published": "2026-10-31T09:24:56Z",
-    "updated": "2026-10-31T09:24:56Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.00766v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.00766v1"
-      }
-    ],
-    "score": 44,
-    "infographic": {
-      "key_insight": "Diffusion generation expands ABX₃ perovskite chemistry and structural diversity, but reliable bandgap-targeted discovery requires topology checks and property validation.",
-      "engineering_relevance": "The workflow could broaden candidate screening for solar-cell absorbers, but predicted bandgaps alone do not establish photovoltaic suitability.",
-      "method": [
-        "Generate candidate ABX₃ structures with a pretrained diffusion model.",
-        "Filter for three-dimensional corner-sharing perovskite connectivity.",
-        "Evaluate bandgaps with MP-trained ALIGNN and check six structures using first-principles calculations."
-      ],
-      "evidence_signal": "Generated candidates show 8.2% in the target bandgap window versus 7.3% for the Materials Project reference, but differing label sources prevent establishing target-condition enrichment.",
-      "watch_item": "ALIGNN fails to outperform a constant baseline on a severe B-site-disjoint test, and relaxation can change structural classification and reveal bandgap discrepancies.",
-      "hashtags": [
-        "#MaterialsDiscovery",
-        "#Perovskites",
-        "#DiffusionModels",
-        "#BandgapEngineering",
-        "#SolarCellMaterials"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-10-31-arxiv-diffusion_based_generative_screening_of_abx_3_perovskite_compositions_for_bandgap_targeted",
-      "paper_title": "Diffusion-Based Generative Screening of ABX$_3$ Perovskite Compositions for Bandgap-Targeted Materials Discovery",
-      "paper_date": "2026-10-31",
-      "paper_category": "Materials Discovery",
-      "generated_at": "2026-11-29T19:45:48",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-19-arxiv-how_to_effectively_manage_the_energy_in_residential_systems_development_and_comparison_of",
-    "arxiv_id": "2611.26412v1",
-    "date": "2026-11-19",
-    "title": "How to Effectively Manage the Energy in Residential Systems: Development and Comparison of Methods",
-    "authors": "Julian Ruddick",
-    "abstract": "The transition from fossil fuels presents significant challenges in energy management. To ensure a sustainable energy future, it is crucial to reduce energy consumption when possible and to synchronize electricity consumption and storage with the production from sources with low greenhouse gas emissions. This thesis explores a variety of energy management methods used to manage batteries, heat pumps, and other energy-related systems. The thesis presents three simulation cases alongside one real-world experiment to compare energy management done through simple rules, optimization, and machine learning methods. Furthermore, this thesis introduces TreeC, a novel machine learning-based method that learns understandable yet efficient energy management strategies, applicable to many cases. The three key contributions of this thesis can be summarized as follows: 1) The developed TreeC method demonstrates competitive performance compared to a variety of energy management approaches, such as model predictive control and reinforcement learning, across a diverse set of energy management problems. The understandability of TreeC's energy management strategies greatly improves the transparency and trustworthiness of machine learning-based energy management. 2) The real-world experiment highlights the need to validate energy management methods on actual hardware and not solely on simulations. Both TreeC and model predictive control performed worse than in simulations, due to, respectively, insufficiently representative training data and the real-time input data not being reliable enough. 3) Energy management algorithms reduce costs in electrified Belgian dwellings, particularly in poorly insulated dwellings, electric vehicle chargers, and photovoltaic installations. However, on average, these cost savings do not yet outweigh the current costs and effort required to implement such algorithms.",
-    "category": "Device Optimization",
-    "source": "arXiv",
-    "published": "2026-11-19T16:59:58Z",
-    "updated": "2026-11-19T16:59:58Z",
-    "primary_category": "eess.SY",
-    "categories": [
-      "eess.SY",
-      "cs.LG",
-      "cs.NE"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.26412v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.26412v1"
-      }
-    ],
-    "score": 42,
-    "infographic": {
-      "key_insight": "TreeC learns understandable residential energy-management strategies with competitive performance against model predictive control and reinforcement learning.",
-      "engineering_relevance": "Coordinating batteries, heat pumps, EV charging, and photovoltaic systems can lower household energy costs, though implementation costs may outweigh savings.",
-      "method": [
-        "Compare rule-based, optimization, and machine learning controllers.",
-        "Develop TreeC to learn understandable energy-management strategies.",
-        "Evaluate methods in three simulation cases and one real-world experiment."
-      ],
-      "evidence_signal": "The thesis reports competitive TreeC performance across diverse problems, but both TreeC and model predictive control performed worse on real hardware than in simulations.",
-      "watch_item": "Deployment requires representative training data and reliable real-time inputs; current implementation costs and effort exceed average reported savings.",
-      "hashtags": [
-        "#ResidentialEnergy",
-        "#EnergyManagement",
-        "#InterpretableAI",
-        "#Photovoltaics",
-        "#HardwareValidation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-19-arxiv-how_to_effectively_manage_the_energy_in_residential_systems_development_and_comparison_of",
-      "paper_title": "How to Effectively Manage the Energy in Residential Systems: Development and Comparison of Methods",
-      "paper_date": "2026-11-19",
-      "paper_category": "Device Optimization",
-      "generated_at": "2026-11-29T19:45:50",
+      "generated_at": "2026-12-01T00:47:46",
       "generator": "openai"
     }
   }

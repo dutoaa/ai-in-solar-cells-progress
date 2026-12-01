@@ -1,19 +1,19 @@
 {
-  "key_insight": "MOTIF uses LLM-generated material taxonomies—not direct LLM predictions—to improve property prediction for unfamiliar chemistries.",
-  "engineering_relevance": "More robust predictions under chemistry shifts could support screening of new perovskite compositions for solar-cell development.",
+  "key_insight": "MOTIF improves materials property prediction under distribution shift by using LLMs to propose chemical taxonomies rather than predict numerical properties directly.",
+  "engineering_relevance": "The framework could improve screening of unfamiliar perovskite chemistries by making bandgap and solar-cell efficiency predictions more robust.",
   "method": [
-    "Generate candidate taxonomies that group materials into chemically meaningful environments.",
-    "Retain taxonomies that improve training-only pseudo-OOD validation, then select invariant features within each.",
-    "Combine taxonomy-specific predictions through gated aggregation."
+    "Generate candidate material taxonomies with LLMs.",
+    "Retain taxonomies that improve training-only pseudo-OOD validation.",
+    "Select invariant features within each taxonomy and combine predictions through gated aggregation."
   ],
-  "evidence_signal": "On 2D halide perovskites, mean OOD bandgap MAE fell from 0.122 to 0.111 eV; additional evaluations covered 3D perovskite solar-cell efficiencies and structure-split Matbench datasets.",
-  "watch_item": "Benefits depend on whether training-only pseudo-OOD validation captures future chemistry shifts; gains do not establish improved device performance.",
+  "evidence_signal": "On 2D halide perovskites, mean OOD bandgap MAE fell from 0.122 to 0.111 eV; frozen dev/test evaluation also showed smaller improvements, with transfer evaluated on 3D perovskite solar-cell efficiencies and Matbench datasets.",
+  "watch_item": "Taxonomy selection relies on training-derived distribution shifts, which may not represent the novel chemistries encountered in deployment.",
   "hashtags": [
-    "#MaterialsAI",
+    "#MaterialsInformatics",
     "#PerovskiteSolarCells",
     "#OODGeneralization",
-    "#InvariantFeatureSelection",
-    "#LargeLanguageModels"
+    "#LargeLanguageModels",
+    "#InvariantFeatureSelection"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "MOTIF: LLM-Defined Material Taxonomies for OOD Property Prediction via Invariant Feature Selection",
   "paper_date": "2026-11-09",
   "paper_category": "Perovskite Solar Cells",
-  "generated_at": "2026-11-29T19:45:45",
+  "generated_at": "2026-12-01T00:47:46",
   "generator": "openai"
 }
