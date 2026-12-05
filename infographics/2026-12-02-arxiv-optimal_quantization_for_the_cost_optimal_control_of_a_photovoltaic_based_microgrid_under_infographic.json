@@ -1,19 +1,19 @@
 {
-  "key_insight": "Optimal quantization enables accurate cost-optimal control of a photovoltaic–battery microgrid, with value-function error below 0.25% at 1,000 quantization points relative to a Markov chain benchmark.",
-  "engineering_relevance": "The approach supports grid-connected solar and battery scheduling under uncertain generation, household demand and electricity prices.",
+  "key_insight": "Optimal quantization closely approximates cost-optimal control of a grid-connected photovoltaic microgrid with battery storage, reaching below 0.25% value-function deviation from a Markov chain benchmark at 1,000 quantization points.",
+  "engineering_relevance": "The method supports battery charge–discharge decisions under uncertain solar generation, household demand and electricity prices.",
   "method": [
-    "Model generation, demand and prices with seasonally adjusted Ornstein–Uhlenbeck-type processes calibrated on real data.",
-    "Update battery energy using an exact time-stepping scheme accounting for self-discharge and state-dependent efficiencies.",
-    "Solve a finite-horizon Markov decision process by backward recursion, approximating expectations through optimal quantization."
+    "Model generation, demand and prices with seasonally varying Ornstein–Uhlenbeck-type processes calibrated on real data.",
+    "Use exact battery energy-content time stepping with self-discharge and state-dependent efficiencies.",
+    "Solve a finite-horizon Markov decision process by backward recursion with quantized Gaussian noise."
   ],
-  "evidence_signal": "Winter and summer numerical evaluations used a Markov chain benchmark and independent Monte Carlo policy evaluation; value-function differences were about 1% or less for at least 100 points, with identical reported policy costs.",
-  "watch_item": "Battery state-of-charge interpolation, terminal cost and model assumptions contributed more error than quantization, so implementation quality depends on these choices.",
+  "evidence_signal": "Winter and summer evaluations used a Markov chain benchmark and independent Monte Carlo policy assessment; value-function deviations were about 1% or less for at least 100 quantization points, with identical reported policy costs.",
+  "watch_item": "Battery state-of-charge interpolation, terminal-cost choices and model assumptions contributed more error than quantization.",
   "hashtags": [
     "#SolarEnergy",
-    "#MicrogridControl",
+    "#Microgrids",
     "#BatteryStorage",
-    "#OptimalQuantization",
-    "#StochasticOptimization"
+    "#OptimalControl",
+    "#OptimalQuantization"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Optimal Quantization for the Cost-Optimal Control of a Photovoltaic-Based Microgrid under Uncertainty",
   "paper_date": "2026-12-02",
   "paper_category": "AI solar cells",
-  "generated_at": "2026-12-04T20:09:39",
+  "generated_at": "2026-12-05T19:43:39",
   "generator": "openai"
 }
