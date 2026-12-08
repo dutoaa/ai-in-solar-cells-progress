@@ -1,13 +1,13 @@
 {
-  "key_insight": "Constraint-aware reinforcement learning reduces battery power and energy requirements for PV ramp-rate smoothing while maintaining grid-code compliance.",
-  "engineering_relevance": "Jointly considering battery sizing and control can reduce storage requirements for grid-connected PV systems without requiring PV forecasts during deployment.",
+  "key_insight": "Constraint-aware reinforcement learning reduces battery sizing requirements for PV ramp-rate smoothing while maintaining grid-code compliance.",
+  "engineering_relevance": "Jointly designing battery capacity and control can reduce storage requirements for grid-connected PV systems without requiring forecasts during deployment.",
   "method": [
-    "Learn a causal state-feedback policy from historical PV data.",
+    "Learn a causal state-feedback control policy from historical PV data.",
     "Restrict actions to a feasibility interval incorporating ramp-rate, converter-power, and state-of-charge constraints.",
-    "Use full-horizon input-convex neural network optimization as a noncausal sizing benchmark."
+    "Compare against conventional control and a noncausal input-convex neural network optimization benchmark."
   ],
-  "evidence_signal": "Across three real-world PV datasets at a 10%/min ramp-rate limit, CARL reduced peak battery power by 8.7–10.4% and energy capacity by 47.5–62.6% versus conventional ramp-rate control.",
-  "watch_item": "Performance under PV conditions outside the historical training data requires validation; this study concerns PV-storage control, not perovskite cell materials.",
+  "evidence_signal": "Across three real-world PV datasets at a 10%/min ramp-rate limit, CARL reduced peak battery power by 8.7–10.4% and energy capacity by 47.5–62.6% versus conventional ramp-rate control while maintaining compliance.",
+  "watch_item": "Performance under PV conditions beyond the three evaluated datasets remains to be established; this study addresses PV integration, not perovskite cell materials.",
   "hashtags": [
     "#SolarPV",
     "#BatteryStorage",
@@ -21,6 +21,6 @@
   "paper_title": "Battery Energy Storage Sizing in PV Ramp-Rate Smoothing using Constraint-Aware Reinforcement Learning-Based Controller",
   "paper_date": "2026-11-13",
   "paper_category": "Perovskite Solar Cells",
-  "generated_at": "2026-12-06T19:43:41",
+  "generated_at": "2026-12-08T22:52:40",
   "generator": "openai"
 }
