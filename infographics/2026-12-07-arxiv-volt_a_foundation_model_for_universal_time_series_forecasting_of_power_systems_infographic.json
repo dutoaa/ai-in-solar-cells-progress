@@ -1,13 +1,13 @@
 {
   "key_insight": "VOLT is a covariate-informed foundation model for power-system forecasting—not solar-cell design—that reduces zero-shot PV forecasting RMSE by 13.4% versus the second-best foundation model.",
-  "engineering_relevance": "Forecasting load, solar generation, and wind output with limited task-specific data can support renewable integration and power-system operations.",
+  "engineering_relevance": "Forecasting load, solar generation, and wind output with limited task-specific data can support grid operations, with reported inference feasibility on consumer-grade GPUs.",
   "method": [
-    "Extracts target-relevant information from covariates, including future weather inputs.",
+    "Extracts target-relevant covariate information, including future weather inputs.",
     "Supports variable input/output lengths, covariate counts, and temporal resolutions.",
-    "Enables zero-shot forecasting across load, PV generation, and wind power."
+    "Uses a foundation-model approach for zero-shot and few-shot forecasting."
   ],
-  "evidence_signal": "Case studies report zero-shot RMSE reductions of 32.6% for load, 13.4% for PV, and 7.53% for wind versus the second-best foundation model, plus superior full-shot and few-shot performance over representative supervised models.",
-  "watch_item": "Operational accuracy should be validated using forecasted weather covariates; the abstract does not specify their uncertainty or availability during evaluation.",
+  "evidence_signal": "The abstract reports zero-shot RMSE reductions of 32.6% for load, 13.4% for PV, and 7.53% for wind versus the second-best foundation model, plus superior full-shot and few-shot performance over representative supervised models.",
+  "watch_item": "Practical performance should be validated with operational weather forecasts; the abstract does not specify how uncertainty in future meteorological inputs affects accuracy.",
   "hashtags": [
     "#TimeSeriesForecasting",
     "#FoundationModels",
@@ -21,6 +21,6 @@
   "paper_title": "VOLT: A Foundation Model for Universal Time-Series Forecasting of Power Systems",
   "paper_date": "2026-12-07",
   "paper_category": "Device Optimization",
-  "generated_at": "2026-12-08T22:52:22",
+  "generated_at": "2026-12-11T05:02:30",
   "generator": "openai"
 }
