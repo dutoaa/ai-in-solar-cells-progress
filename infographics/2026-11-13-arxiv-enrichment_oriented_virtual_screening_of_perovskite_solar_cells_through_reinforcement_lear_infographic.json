@@ -1,19 +1,19 @@
 {
-  "key_insight": "Surrogate-guided reinforcement learning enriched perovskite recipe shortlists near high-performing measured devices, with PPO and recurrent PPO achieving 7.9× and 8.3× Pure Random’s neighborhood-supported hit rate.",
-  "engineering_relevance": "The framework could help prioritize perovskite solar-cell recipes for fabrication across large composition, device-layer, and processing search spaces.",
+  "key_insight": "Surrogate-guided reinforcement learning enriches perovskite solar-cell recipe shortlists with candidates near high-performing measured devices, without establishing experimental performance.",
+  "engineering_relevance": "The framework could help prioritize recipes for fabrication across a large space of absorber compositions, device layers, and processing choices.",
   "method": [
-    "Use a frozen Tabular Prior-data Fitted Network (TabPFN) to guide recipe generation.",
+    "Use a frozen TabPFN surrogate to guide reinforcement-learning recipe generation.",
     "Compare three learned policies with six baselines using 3,000 surrogate evaluations per run.",
-    "Assess neighborhood support against a reference pool of 890 measured devices."
+    "Assess candidate neighborhoods against a reference pool of 890 measured devices."
   ],
-  "evidence_signal": "Five-fold evaluation on 1,846 devices raised mean PCE from 19.68% to 23.74% through top-ten selection; top-100 supported hit rates were 23% for PPO, 24% for recurrent PPO, and 10% for the strongest baselines.",
-  "watch_item": "Neighborhood support is similarity-sensitive: composition-family matches fell from 65.4% at 0.80 similarity to 11.7% at 0.90, and results do not establish experimental performance, seed robustness, or matched-budget advantage.",
+  "evidence_signal": "Five-fold evaluation on 1,846 devices raised mean PCE from 19.68% to 23.74% through top-ten selection; separately, top-100 neighborhood-supported hit rates were 23% for PPO and 24% for recurrent PPO, versus 2.9% for Pure Random.",
+  "watch_item": "Support remains similarity-sensitive: among 9,000 generated recipes, composition-family matches fell from 65.4% at similarity 0.80 to 11.7% at 0.90; experimental gains, seed robustness, and matched-budget advantage remain unproven.",
   "hashtags": [
     "#PerovskiteSolarCells",
+    "#MaterialsDiscovery",
     "#ReinforcementLearning",
     "#VirtualScreening",
-    "#MaterialsDiscovery",
-    "#SurrogateModeling"
+    "#TabPFN"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Enrichment-Oriented Virtual Screening of Perovskite Solar Cells through Reinforcement Learning",
   "paper_date": "2026-11-13",
   "paper_category": "Materials Discovery",
-  "generated_at": "2026-12-11T05:02:07",
+  "generated_at": "2026-12-12T04:53:07",
   "generator": "openai"
 }
