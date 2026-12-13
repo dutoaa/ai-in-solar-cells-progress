@@ -1,13 +1,13 @@
 {
-  "key_insight": "Machine-learned molecular dynamics predicts that approximately 0.5% biaxial tensile strain transforms MAPbI₃ from tetragonal to cubic at 300 K.",
-  "engineering_relevance": "Finite-temperature strain modeling can guide epitaxial design of perovskite absorbers by predicting structural transitions and band-gap tuning.",
+  "key_insight": "Machine-learned molecular dynamics predicts that approximately 0.5% tensile strain drives MAPbI₃ from tetragonal to cubic symmetry at 300 K while retaining preferential molecular orientations.",
+  "engineering_relevance": "Finite-temperature strain modeling can guide epitaxial design of perovskite absorbers by predicting phase stability and band-gap shifts.",
   "method": [
     "Train machine-learned force fields on-the-fly using DFT.",
-    "Run nanosecond-long bulk and free-standing slab simulations with constrained in-plane lattice vectors.",
-    "Track lattice symmetry, octahedral tilts, molecular orientations, and snapshot-averaged band gaps."
+    "Run nanosecond-scale bulk and free-standing slab simulations with fixed in-plane lattice vectors.",
+    "Average band gaps over molecular-dynamics snapshots."
   ],
-  "evidence_signal": "The predicted transition agrees with experiments on MAPbI₃ films on KCl, while snapshot-averaged band gaps reproduce the experimental tensile-strain blue shift that static averaged structures miss.",
-  "watch_item": "Results concern MAPbI₃ at 300 K in bulk and free-standing slab models; explicit substrate interfaces and other operating conditions require further validation.",
+  "evidence_signal": "The predicted transition and tensile-strain band-gap blue shift agree with reported experiments, while bulk and slab models show consistent trends.",
+  "watch_item": "Static averaged structures predict the opposite band-gap trend, so reliable strain engineering requires finite-temperature ensemble sampling.",
   "hashtags": [
     "#PerovskiteSolarCells",
     "#MachineLearnedForceFields",
@@ -21,6 +21,6 @@
   "paper_title": "Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics",
   "paper_date": "2026-11-23",
   "paper_category": "Perovskite Solar Cells",
-  "generated_at": "2026-12-08T22:52:43",
+  "generated_at": "2026-12-13T03:37:46",
   "generator": "openai"
 }
