@@ -24,23 +24,23 @@
         "url": "https://arxiv.org/pdf/2612.16765v1"
       }
     ],
-    "score": 95,
+    "score": 90,
     "infographic": {
-      "key_insight": "The “ion-free” voltage identifies a reference state with minimized ionic space charge, enabling experimental estimates of ion-induced efficiency losses or gains in perovskite solar cells.",
-      "engineering_relevance": "This reference helps distinguish ionic effects from other performance changes when evaluating device designs and interfacial layers.",
+      "key_insight": "The “ion-free” voltage identifies a reference state with minimized ionic space charge, enabling experimental quantification of ion-induced efficiency losses or gains in perovskite solar cells.",
+      "engineering_relevance": "This reference helps distinguish ionic performance effects from other device losses and evaluate interfacial-layer designs.",
       "method": [
         "Measure transient ion currents using bias-assisted charge extraction across preconditioning voltages.",
-        "Identify the ion-free voltage from a change in slope of the initial current signal.",
-        "Equilibrate at this voltage, then measure performance before ions redistribute."
+        "Identify the ion-free voltage from a slope change in the initial current signal, indicating reversal of ionic accumulation.",
+        "Equilibrate at that voltage, then measure performance before ions can respond."
       ],
-      "evidence_signal": "Drift-diffusion simulations link the slope change to reversal of ionic accumulation polarity, and the method is applied to assess SAM and BCP interfacial layers.",
-      "watch_item": "The reference minimizes ionic electrostatic effects rather than removing ions, and performance measurements must be faster than ionic redistribution.",
+      "evidence_signal": "Drift-diffusion simulations support the slope-change criterion, and the analysis evaluates how SAM and BCP interfacial layers influence built-in and ion-free voltages.",
+      "watch_item": "“Ion-free” means minimized ionic electrostatic effects, not removal of ions; performance measurements must be faster than ionic redistribution.",
       "hashtags": [
         "#PerovskiteSolarCells",
         "#IonMigration",
         "#Photovoltaics",
         "#DevicePhysics",
-        "#TransientMeasurements"
+        "#InterfaceEngineering"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -48,7 +48,7 @@
       "paper_title": "Quantification of ionic losses in perovskite solar cells by experimentally determining the \"ion-free\" voltage",
       "paper_date": "2026-12-10",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:13",
+      "generated_at": "2026-12-14T02:59:46",
       "generator": "openai"
     }
   },
@@ -77,23 +77,23 @@
         "url": "https://arxiv.org/pdf/2612.12548v1"
       }
     ],
-    "score": 78,
+    "score": 73,
     "infographic": {
-      "key_insight": "A generative AI and property-prediction workflow produced 490,000 hypothetical perovskite compositions and identified approximately 96,000 that met screening criteria.",
-      "engineering_relevance": "The workflow can prioritize perovskite compositions for further computational investigation, including electronic-property assessment relevant to potential solar-cell materials.",
+      "key_insight": "A generative AI and property-prediction workflow produced 490,000 hypothetical perovskite compositions and identified approximately 96,000 meeting combined screening criteria.",
+      "engineering_relevance": "The workflow can prioritize perovskite compositions for further computational investigation, potentially supporting solar-cell materials discovery without establishing device performance.",
       "method": [
         "Generate hypothetical compositions with a tailored generative adversarial network.",
         "Predict formation energy, tolerance factor, band gap, and metallicity using models trained on first-principles data.",
-        "Screen candidates using thermodynamic, geometric, electronic, and inter-model consistency criteria."
+        "Screen candidates using thermodynamic, geometric, electronic, and inter-model consistency thresholds."
       ],
-      "evidence_signal": "The abstract reports improved predictive performance in comparative benchmarking and approximately 96,000 compositions passing screening, but provides no numerical accuracy metrics.",
-      "watch_item": "Passing model-based screening does not establish synthesizability, experimental stability, or solar-cell performance.",
+      "evidence_signal": "The abstract reports improved predictive performance in comparative benchmarking and approximately 96,000 screened candidates, but provides no numerical accuracy metrics.",
+      "watch_item": "Passing model-based screening does not establish synthesizability, operational stability, or solar-cell efficiency; candidates require further validation.",
       "hashtags": [
         "#Perovskites",
-        "#GenerativeAI",
         "#MaterialsDiscovery",
+        "#GenerativeAI",
         "#MachineLearning",
-        "#ComputationalMaterials"
+        "#SolarCellMaterials"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,60 +101,7 @@
       "paper_title": "Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction",
       "paper_date": "2026-12-08",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-13T03:37:15",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-13-arxiv-enrichment_oriented_virtual_screening_of_perovskite_solar_cells_through_reinforcement_lear",
-    "arxiv_id": "2611.18043v2",
-    "date": "2026-11-13",
-    "title": "Enrichment-Oriented Virtual Screening of Perovskite Solar Cells through Reinforcement Learning",
-    "authors": "Yezeyuan Zheng, Ziyang Hu, Maojun Sun, Ruijian Han, Jian Huang, Guanhua Chen",
-    "abstract": "Experimental optimization of perovskite solar cells is constrained by combinatorial diversity in absorber compositions, device layers, and processing, which makes virtual screening attractive for prioritizing recipes before fabrication. We develop a surrogate-guided reinforcement-learning framework that casts recipe generation as virtual screening, enriching candidate shortlists near high-performing experimental neighbors. A frozen Tabular Prior-data Fitted Network (TabPFN) guides recipe generation, while a reference pool of 890 measured devices enables neighborhood-based assessment. Five-fold evaluation on 1,846 devices shows top-ten selection raises mean power conversion efficiency (PCE) from 19.68\\% to 23.74\\%. Three learned policies are compared with six baselines under 3,000 surrogate evaluations per run. In top-100 shortlists, Proximal policy optimization (PPO) and recurrent PPO (RPPO) achieve neighborhood-supported hit rates of 23\\% and 24\\% (7.9- and 8.3-fold Pure Random's 2.9\\%), versus 10\\% (3.4-fold) for the baselines with the highest supported hit rate (L-SHADE and Ax BO, tied) at $K = 100$. Gains coexist with weak-support fractions. Of 9,000 recipes, 65.4\\% match a composition family at similarity 0.80, falling to 11.7\\% at 0.90. Results support enrichment-oriented prioritization but not experimental performance, seed robustness, or matched-budget advantage.",
-    "category": "Materials Discovery",
-    "source": "arXiv",
-    "published": "2026-11-13T11:13:34Z",
-    "updated": "2026-11-25T02:28:39Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.18043v2"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.18043v2"
-      }
-    ],
-    "score": 73,
-    "infographic": {
-      "key_insight": "Surrogate-guided reinforcement learning enriched perovskite recipe shortlists near high-performing measured devices, without establishing experimental performance gains.",
-      "engineering_relevance": "The framework could help prioritize fabrication candidates across a combinatorial space of absorber compositions, device layers, and processing choices.",
-      "method": [
-        "Generate recipes with reinforcement learning guided by a frozen TabPFN surrogate.",
-        "Assess neighborhood support using a reference pool of 890 measured devices.",
-        "Compare three learned policies with six baselines at 3,000 surrogate evaluations per run."
-      ],
-      "evidence_signal": "Five-fold evaluation on 1,846 devices raised mean PCE from 19.68% to 23.74% through top-ten selection; separately, top-100 neighborhood-supported hit rates reached 23–24% for PPO/RPPO versus 2.9% for Pure Random.",
-      "watch_item": "Support was similarity-sensitive: composition-family matches fell from 65.4% at 0.80 similarity to 11.7% at 0.90, and experimental performance, seed robustness, and matched-budget advantage remain unestablished.",
-      "hashtags": [
-        "#PerovskiteSolarCells",
-        "#MaterialsDiscovery",
-        "#ReinforcementLearning",
-        "#VirtualScreening",
-        "#AIForScience"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-13-arxiv-enrichment_oriented_virtual_screening_of_perovskite_solar_cells_through_reinforcement_lear",
-      "paper_title": "Enrichment-Oriented Virtual Screening of Perovskite Solar Cells through Reinforcement Learning",
-      "paper_date": "2026-11-13",
-      "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-13T03:37:17",
+      "generated_at": "2026-12-14T02:59:48",
       "generator": "openai"
     }
   },
@@ -183,17 +130,17 @@
         "url": "https://arxiv.org/pdf/2612.17041v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "Lateral disorder lowers photovoltaic open-circuit voltage, with weak-disorder losses governed mainly by variance and stronger-disorder losses increasingly sensitive to distribution shape and low-voltage tails.",
-      "engineering_relevance": "Spatially resolved material measurements can help estimate device-level voltage and efficiency losses and guide efforts to improve uniformity.",
+      "key_insight": "Lateral disorder reduces photovoltaic voltage, with weak disorder governed mainly by variance and stronger disorder increasingly shaped by skewness and low-voltage tails.",
+      "engineering_relevance": "Spatially resolved material measurements can help quantify device-level voltage and efficiency losses and guide efforts to improve uniformity.",
       "method": [
-        "Derive an exact statistical voltage penalty in the equipotential regime using a cumulant generating function.",
-        "Validate analytical predictions with finite element simulations of electrically coupled local photodiodes.",
-        "Connect disorder to carrier lifetime, doping, and band-gap variations."
+        "Derive an exact statistical voltage penalty for electrically equipotential photodiodes.",
+        "Validate analytical predictions using finite element simulations of spatially coupled photodiodes.",
+        "Apply the framework to measured doping distributions."
       ],
-      "evidence_signal": "The abstract reports agreement with finite element simulations and application to experimentally measured doping distributions, but provides no numerical accuracy or loss estimates.",
-      "watch_item": "The exact analytical result assumes an equipotential regime; devices with appreciable lateral voltage variation require treatment of spatial coupling.",
+      "evidence_signal": "The abstract reports simulation agreement with analytical predictions and an application to experimentally measured doping distributions, but gives no numerical performance metrics.",
+      "watch_item": "The exact analytical result assumes an equipotential regime; devices with appreciable lateral voltage variations require spatially coupled modeling.",
       "hashtags": [
         "#Photovoltaics",
         "#SolarCells",
@@ -207,7 +154,7 @@
       "paper_title": "Performance Cost of Lateral Disorder in Photovoltaic Devices",
       "paper_date": "2026-12-10",
       "paper_category": "Device Optimization",
-      "generated_at": "2026-12-13T03:37:19",
+      "generated_at": "2026-12-14T02:59:50",
       "generator": "openai"
     }
   },
@@ -238,20 +185,20 @@
         "url": "https://arxiv.org/pdf/2612.16236v1"
       }
     ],
-    "score": 67,
+    "score": 62,
     "infographic": {
-      "key_insight": "ZeMAG enables zero-shot voltage control across distribution networks by addressing observation, action-range, and loading-scale mismatches rather than network structure alone.",
-      "engineering_relevance": "The approach could reduce network-specific simulator development and retraining for distributed voltage control using photovoltaic inverters.",
+      "key_insight": "ZeMAG enables zero-shot voltage control across distribution networks by addressing differences in observation scales, action ranges, and loading relative to inverter capacity.",
+      "engineering_relevance": "The approach could reduce network-specific simulation and retraining for distributed voltage control using photovoltaic inverters.",
       "method": [
         "Use an inductive graph policy that observes each agent’s local control zone.",
         "Express observations relative to zone-specific references and retain the training action range.",
-        "Reduce excessive commands with a model-free, self-calibrating gain driven by online voltage feedback."
+        "Apply a model-free, self-calibrating gain to reduce excessive commands using online voltage feedback."
       ],
-      "evidence_signal": "Across 33-, 141-, and 322-bus networks with 6–38 agents, ZeMAG transferred zero-shot in all six directions; transfers between the two larger networks matched or exceeded every target-trained baseline.",
-      "watch_item": "The abstract reports evaluation on three networks, leaving field robustness and voltage safety during online gain calibration unestablished.",
+      "evidence_signal": "Tests on 33-, 141-, and 322-bus networks with 6–38 agents achieved zero-shot transfer in all six directions; transfers between the two larger networks matched or exceeded every baseline trained on the target network.",
+      "watch_item": "Evidence is limited to the three evaluated networks; field robustness and the safety of online gain calibration require further validation.",
       "hashtags": [
-        "#GraphReinforcementLearning",
-        "#MultiAgentSystems",
+        "#MultiAgentRL",
+        "#GraphLearning",
         "#VoltageControl",
         "#SolarIntegration",
         "#ZeroShotTransfer"
@@ -262,113 +209,7 @@
       "paper_title": "Zero-Shot Multi-Agent Graph Reinforcement Learning for Distributed Active Voltage Control",
       "paper_date": "2026-12-10",
       "paper_category": "AI solar cells",
-      "generated_at": "2026-12-13T03:37:22",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-07-arxiv-chemical_design_and_discovery_of_large_bandgap_quaternary_zintl_semiconductors",
-    "arxiv_id": "2612.12141v1",
-    "date": "2026-12-07",
-    "title": "Chemical Design and Discovery of Large Bandgap Quaternary Zintl Semiconductors",
-    "authors": "Yagmur Coban, Genevieve Amobi, Gayatri Viswanathan, Obadiah Reid, Zhenkun Yuan, Krill Kovnir",
-    "abstract": "Ternary AM2P2 Zintl phosphides in the CaAl2Si2 structural prototype have emerged as promising optoelectronic materials, showing good optical absorption, stability, and long carrier lifetimes. However, within this class of materials, there is interest in identifying compounds with larger direct bandgaps (> 1.8 eV), for instance, for top-cell solar absorbers. Targeting larger bandgap Zintl materials, we explore a new quaternary chemical space derived from the AM2P2 prototype structures by aliovalent substitution, replacing the A-site with an alkali element and the two M-sites with a charge-balanced combination of divalent and trivalent cations to form AMM'P2 (A=Na, K, Rb, Cs; M = Mg, Ca, Zn, Cd; M' = Al, Sc, Ga, In) compounds. Through first-principles computational screening, we predict 46 new AMM'P2 quaternaries with good computed thermodynamic stability, many of which exhibit large bandgaps. Among the predicted compounds, NaZnAlP2 stands out as it combines a large bandgap with earth-abundant elements and favorable intrinsic defect properties. Through solid-state synthesis guided by in situ PXRD, we synthesize the novel NaZnAlP2 and establish an optimized route for obtaining phase-pure powders. Our diffuse reflectance measurements confirm the large bandgap (2.18 eV) for this novel quaternary material, and the initial results indicate that it shares the good stability and long carrier lifetime observed in ternary Zintl phosphides. A few other predicted quaternary Zintl materials are synthesized as well: KZnAlP2, KZnInP2, and NaMgInP2 with bandgaps ranging from 1.5 eV to 2.4 eV. Our work unveils a new family of alkali-based quaternary AMM'P2 materials with promising optoelectronic properties for photovoltaic applications, especially tandem solar cells, and highlights how combining theoretical screening and experiments can lead to the discovery of novel functional materials.",
-    "category": "Degradation and Stability",
-    "source": "arXiv",
-    "published": "2026-12-07T22:05:52Z",
-    "updated": "2026-12-07T22:05:52Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.12141v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.12141v1"
-      }
-    ],
-    "score": 64,
-    "infographic": {
-      "key_insight": "Computational screening and synthesis reveal a new family of quaternary Zintl semiconductors, including NaZnAlP2 with a measured 2.18 eV bandgap.",
-      "engineering_relevance": "These materials could enable wide-bandgap top absorbers for tandem solar cells, with NaZnAlP2 combining earth-abundant elements and promising optoelectronic properties.",
-      "method": [
-        "Design charge-balanced AMM′P2 compounds through aliovalent substitution of ternary Zintl phosphides.",
-        "Screen thermodynamic stability, bandgaps, and intrinsic defects using first-principles calculations.",
-        "Guide solid-state synthesis with in situ powder X-ray diffraction and measure optical bandgaps by diffuse reflectance."
-      ],
-      "evidence_signal": "The study predicts 46 thermodynamically promising compounds and synthesizes four quaternaries with reported bandgaps spanning 1.5–2.4 eV.",
-      "watch_item": "Stability and long carrier lifetime results are preliminary; device efficiency and operational durability are not established in the abstract.",
-      "hashtags": [
-        "#ZintlSemiconductors",
-        "#ComputationalMaterials",
-        "#MaterialsDiscovery",
-        "#TandemSolarCells",
-        "#WideBandgap"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-07-arxiv-chemical_design_and_discovery_of_large_bandgap_quaternary_zintl_semiconductors",
-      "paper_title": "Chemical Design and Discovery of Large Bandgap Quaternary Zintl Semiconductors",
-      "paper_date": "2026-12-07",
-      "paper_category": "Degradation and Stability",
-      "generated_at": "2026-12-13T03:37:24",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-10-arxiv-leveraging_quantum_game_readouts_in_reservoir_computing_for_robust_photovoltaic_output_for",
-    "arxiv_id": "2612.16625v1",
-    "date": "2026-12-10",
-    "title": "Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting",
-    "authors": "Georgios D. Varsamis, Ioannis Liliopoulos, Konstantinos Rallis, Evangelos Tsipas, Ioannis G. Karafyllidis, Georgios Ch. Sirakoulis",
-    "abstract": "Accurate renewable energy forecasting is complicated by the unpredictable and complex dynamics of weather systems. While classical Reservoir Computing mitigates the computational costs associated with training standard recurrent neural networks, its predictive performance remains fundamentally bounded by the linear separability of the reservoir's temporal states. To address this limitation, this paper proposes a hybrid quantum-classical architecture that pairs dual, parallel classical reservoirs for temporal state extraction with a novel Quantum Kernel Ridge Regression readout. The quantum readout is driven by a Quantum Game-based feature map, where the classical temporal features are cast as independent players that apply data-driven strategy gates to a shared, entangled quantum state. By projecting the temporal dynamics into a high-dimensional quantum Hilbert space, the model naturally captures complex, non-linear interference patterns that both classical linear and standard non-linear kernel readouts struggle to map effectively. Empirical evaluations conducted on a real-world solar energy production dataset across multiple temporal distribution splits confirm that the proposed quantum-enhanced model delivers higher predictive accuracy compared to both standard linear and classical Radial Basis Function (RBF) baselines. Furthermore, the quantum framework successfully smooths out the chaotic initialization instability that typically hinders classical reservoir computing.",
-    "category": "Degradation and Stability",
-    "source": "arXiv",
-    "published": "2026-12-10T12:12:27Z",
-    "updated": "2026-12-10T12:12:27Z",
-    "primary_category": "quant-ph",
-    "categories": [
-      "quant-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.16625v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.16625v1"
-      }
-    ],
-    "score": 63,
-    "infographic": {
-      "key_insight": "A quantum game-based readout improves photovoltaic output forecasting by capturing nonlinear relationships in classical reservoir states.",
-      "engineering_relevance": "More accurate forecasts with lower sensitivity to reservoir initialization could support solar generation scheduling and grid integration.",
-      "method": [
-        "Extract temporal features using two parallel classical reservoirs.",
-        "Encode features as player strategy gates acting on a shared entangled quantum state.",
-        "Predict photovoltaic output using quantum kernel ridge regression."
-      ],
-      "evidence_signal": "On a real-world solar production dataset across multiple temporal splits, the abstract reports higher predictive accuracy than linear and classical RBF readouts, with reduced initialization instability.",
-      "watch_item": "The abstract provides no numerical gains or quantum hardware resource estimates, leaving practical cost and scalability unclear.",
-      "hashtags": [
-        "#SolarForecasting",
-        "#ReservoirComputing",
-        "#QuantumMachineLearning",
-        "#QuantumKernels",
-        "#GridIntegration"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-arxiv-leveraging_quantum_game_readouts_in_reservoir_computing_for_robust_photovoltaic_output_for",
-      "paper_title": "Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting",
-      "paper_date": "2026-12-10",
-      "paper_category": "Degradation and Stability",
-      "generated_at": "2026-12-13T03:37:26",
+      "generated_at": "2026-12-14T02:59:52",
       "generator": "openai"
     }
   },
@@ -401,14 +242,14 @@
     "score": 62,
     "infographic": {
       "key_insight": "Solvent-mediated engineering of the buried 2PACz/perovskite interface improves triple-cation solar cells’ thermal cycling resilience under simulated low-Earth-orbit conditions.",
-      "engineering_relevance": "Interface treatment offers a route to more temperature-stable perovskite photovoltaics for space power systems.",
+      "engineering_relevance": "Interface optimization could support more thermally resilient, lightweight perovskite photovoltaics for space applications.",
       "method": [
-        "Modify the 2PACz transport-layer interface using selective solvent washing.",
-        "Test devices under simultaneous −150 to +150 °C cycling, AM0-equivalent illumination, and vacuum.",
-        "Investigate buried-interface energetics, residual strain relaxation, and leakage or shunt pathways."
+        "Selectively solvent-wash the 2PACz charge-transport interface.",
+        "Evaluate devices under simultaneous −150 to +150 °C cycling, AM0-equivalent illumination, and vacuum.",
+        "Investigate buried-interface energetics, residual strain relaxation, and leakage pathways."
       ],
-      "evidence_signal": "The abstract reports an efficiency temperature coefficient improvement from −0.4%/°C to −0.06%/°C and approximately 85% performance recovery.",
-      "watch_item": "The abstract does not specify cycle count or long-duration validation, limiting assessment of mission-lifetime durability.",
+      "evidence_signal": "The abstract reports a temperature coefficient of efficiency improvement from −0.4%/°C to −0.06%/°C and approximately 85% performance recovery.",
+      "watch_item": "The abstract does not specify cycle count or demonstrate combined radiation and thermal stress durability, limiting conclusions about orbital lifetime.",
       "hashtags": [
         "#PerovskiteSolarCells",
         "#InterfaceEngineering",
@@ -422,7 +263,166 @@
       "paper_title": "Interface Engineering Enhances Thermal Cycling Stability of Triple-Cation Perovskite Solar Cells under Low-Earth-Orbit Conditions",
       "paper_date": "2026-12-03",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:27",
+      "generated_at": "2026-12-14T02:59:53",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-11-arxiv-engineering_ultra_broadband_mxene_metasurface_absorbers_for_efficient_solar_thermophotovol",
+    "arxiv_id": "2612.17910v1",
+    "date": "2026-12-11",
+    "title": "Engineering Ultra-Broadband MXene Metasurface Absorbers for Efficient Solar Thermophotovoltaic Energy Conversion",
+    "authors": "Rajib Lochan Ghadei, Rishi Maiti",
+    "abstract": "Efficient solar thermophotovoltaic (STPV) energy conversion requires an optimized absorber-emitter that maximizes solar harvesting while tailoring thermal emission to the photovoltaic (PV) cell's spectral response. Here, we propose an optimized Ti3C2Tx MXene-based dual split-ring star metastructure for STPV energy conversion using an InAs PV cell. Moving beyond conventional MXene absorber studies, which primarily focused on absorption or photothermal conversion, this work establishes a complete solar absorption-thermal emission-photovoltaic conversion pathway and quantitatively evaluates its electrical energy-generation capability. The metastructure exploits synergistic gap plasmonic resonance (GPR), localized plasmonic resonance (LPR), and magnetic resonance (MR), while intrinsic material losses promote strong electromagnetic energy dissipation. The optimized design achieves a maximum average absorptivity of 99.86%, a 3720 nm bandwidth above 90% absorptivity, and an AM1.5-weighted total solar absorptance of 99.97%. It also exhibits near-blackbody thermal emission, with total emittance of 99.55-99.86% over 500-1200 K. Integration with an InAs PV cell yields a maximum electrical power density of 0.696 W cm^-2 and a short-circuit current density of 6.54 A cm^-2 at 1200 K, corresponding to a TPV efficiency of 11.56%. The integrated STPV system achieves a maximum efficiency of 9.30% at 1200 K under a solar concentration factor of 1000. These results demonstrate the conversion of absorbed solar energy into electrical power through an intermediate thermal-emission process. Furthermore, machine-learning-assisted regression coupled with genetic-algorithm optimization facilitates efficient metastructure design while reducing computational effort. Overall, this work establishes a promising MXene-based platform for medium-temperature solar thermophotovoltaic energy conversion.",
+    "category": "Device Optimization",
+    "source": "arXiv",
+    "published": "2026-12-11T03:06:57Z",
+    "updated": "2026-12-11T03:06:57Z",
+    "primary_category": "physics.app-ph",
+    "categories": [
+      "physics.app-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.17910v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.17910v1"
+      }
+    ],
+    "score": 61,
+    "infographic": {
+      "key_insight": "An optimized MXene metasurface is predicted to enable 9.30% solar thermophotovoltaic efficiency by coupling broadband solar absorption, thermal emission, and an InAs photovoltaic cell.",
+      "engineering_relevance": "The design offers a route to medium-temperature solar-to-electric conversion, with machine-learning-assisted optimization reducing metastructure design effort.",
+      "method": [
+        "Design a Ti3C2Tx MXene dual split-ring star metastructure using coupled plasmonic and magnetic resonances.",
+        "Combine regression models with genetic-algorithm optimization to tune the metastructure.",
+        "Evaluate solar absorption, thermal emission, and electrical conversion with an InAs photovoltaic cell."
+      ],
+      "evidence_signal": "The abstract reports 99.97% AM1.5-weighted solar absorptance and, at 1200 K, 0.696 W/cm² electrical power density and 11.56% TPV efficiency; integrated STPV efficiency reaches 9.30% under 1000-fold solar concentration.",
+      "watch_item": "The abstract does not report experimental validation; MXene durability at 1200 K and practical operation under 1000-fold solar concentration remain implementation concerns.",
+      "hashtags": [
+        "#MXene",
+        "#Metasurfaces",
+        "#SolarThermophotovoltaics",
+        "#MachineLearning",
+        "#DeviceOptimization"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-11-arxiv-engineering_ultra_broadband_mxene_metasurface_absorbers_for_efficient_solar_thermophotovol",
+      "paper_title": "Engineering Ultra-Broadband MXene Metasurface Absorbers for Efficient Solar Thermophotovoltaic Energy Conversion",
+      "paper_date": "2026-12-11",
+      "paper_category": "Device Optimization",
+      "generated_at": "2026-12-14T02:59:55",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-07-arxiv-chemical_design_and_discovery_of_large_bandgap_quaternary_zintl_semiconductors",
+    "arxiv_id": "2612.12141v1",
+    "date": "2026-12-07",
+    "title": "Chemical Design and Discovery of Large Bandgap Quaternary Zintl Semiconductors",
+    "authors": "Yagmur Coban, Genevieve Amobi, Gayatri Viswanathan, Obadiah Reid, Zhenkun Yuan, Krill Kovnir",
+    "abstract": "Ternary AM2P2 Zintl phosphides in the CaAl2Si2 structural prototype have emerged as promising optoelectronic materials, showing good optical absorption, stability, and long carrier lifetimes. However, within this class of materials, there is interest in identifying compounds with larger direct bandgaps (> 1.8 eV), for instance, for top-cell solar absorbers. Targeting larger bandgap Zintl materials, we explore a new quaternary chemical space derived from the AM2P2 prototype structures by aliovalent substitution, replacing the A-site with an alkali element and the two M-sites with a charge-balanced combination of divalent and trivalent cations to form AMM'P2 (A=Na, K, Rb, Cs; M = Mg, Ca, Zn, Cd; M' = Al, Sc, Ga, In) compounds. Through first-principles computational screening, we predict 46 new AMM'P2 quaternaries with good computed thermodynamic stability, many of which exhibit large bandgaps. Among the predicted compounds, NaZnAlP2 stands out as it combines a large bandgap with earth-abundant elements and favorable intrinsic defect properties. Through solid-state synthesis guided by in situ PXRD, we synthesize the novel NaZnAlP2 and establish an optimized route for obtaining phase-pure powders. Our diffuse reflectance measurements confirm the large bandgap (2.18 eV) for this novel quaternary material, and the initial results indicate that it shares the good stability and long carrier lifetime observed in ternary Zintl phosphides. A few other predicted quaternary Zintl materials are synthesized as well: KZnAlP2, KZnInP2, and NaMgInP2 with bandgaps ranging from 1.5 eV to 2.4 eV. Our work unveils a new family of alkali-based quaternary AMM'P2 materials with promising optoelectronic properties for photovoltaic applications, especially tandem solar cells, and highlights how combining theoretical screening and experiments can lead to the discovery of novel functional materials.",
+    "category": "Degradation and Stability",
+    "source": "arXiv",
+    "published": "2026-12-07T22:05:52Z",
+    "updated": "2026-12-07T22:05:52Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.12141v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.12141v1"
+      }
+    ],
+    "score": 59,
+    "infographic": {
+      "key_insight": "Computational screening and synthesis reveal a new family of quaternary Zintl semiconductors, including NaZnAlP2 with a measured 2.18 eV bandgap.",
+      "engineering_relevance": "These materials could enable wide-bandgap top absorbers for tandem solar cells, with NaZnAlP2 combining earth-abundant elements and promising optoelectronic properties.",
+      "method": [
+        "Design charge-balanced AMM′P2 compounds through aliovalent substitution of ternary Zintl phosphides.",
+        "Use first-principles screening to evaluate thermodynamic stability, bandgaps, and intrinsic defects.",
+        "Guide solid-state synthesis with in situ powder X-ray diffraction and measure optical bandgaps by diffuse reflectance."
+      ],
+      "evidence_signal": "The study predicts 46 thermodynamically promising quaternaries and synthesizes four, with measured bandgaps spanning 1.5–2.4 eV and initial indications of good stability and long carrier lifetime for NaZnAlP2.",
+      "watch_item": "Stability and carrier-lifetime findings are preliminary, and the abstract reports no solar-cell device performance or operational durability testing.",
+      "hashtags": [
+        "#ZintlSemiconductors",
+        "#ComputationalMaterials",
+        "#MaterialsDiscovery",
+        "#TandemSolarCells",
+        "#WideBandgap"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-07-arxiv-chemical_design_and_discovery_of_large_bandgap_quaternary_zintl_semiconductors",
+      "paper_title": "Chemical Design and Discovery of Large Bandgap Quaternary Zintl Semiconductors",
+      "paper_date": "2026-12-07",
+      "paper_category": "Degradation and Stability",
+      "generated_at": "2026-12-14T02:59:57",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-10-arxiv-leveraging_quantum_game_readouts_in_reservoir_computing_for_robust_photovoltaic_output_for",
+    "arxiv_id": "2612.16625v1",
+    "date": "2026-12-10",
+    "title": "Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting",
+    "authors": "Georgios D. Varsamis, Ioannis Liliopoulos, Konstantinos Rallis, Evangelos Tsipas, Ioannis G. Karafyllidis, Georgios Ch. Sirakoulis",
+    "abstract": "Accurate renewable energy forecasting is complicated by the unpredictable and complex dynamics of weather systems. While classical Reservoir Computing mitigates the computational costs associated with training standard recurrent neural networks, its predictive performance remains fundamentally bounded by the linear separability of the reservoir's temporal states. To address this limitation, this paper proposes a hybrid quantum-classical architecture that pairs dual, parallel classical reservoirs for temporal state extraction with a novel Quantum Kernel Ridge Regression readout. The quantum readout is driven by a Quantum Game-based feature map, where the classical temporal features are cast as independent players that apply data-driven strategy gates to a shared, entangled quantum state. By projecting the temporal dynamics into a high-dimensional quantum Hilbert space, the model naturally captures complex, non-linear interference patterns that both classical linear and standard non-linear kernel readouts struggle to map effectively. Empirical evaluations conducted on a real-world solar energy production dataset across multiple temporal distribution splits confirm that the proposed quantum-enhanced model delivers higher predictive accuracy compared to both standard linear and classical Radial Basis Function (RBF) baselines. Furthermore, the quantum framework successfully smooths out the chaotic initialization instability that typically hinders classical reservoir computing.",
+    "category": "Degradation and Stability",
+    "source": "arXiv",
+    "published": "2026-12-10T12:12:27Z",
+    "updated": "2026-12-10T12:12:27Z",
+    "primary_category": "quant-ph",
+    "categories": [
+      "quant-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.16625v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.16625v1"
+      }
+    ],
+    "score": 58,
+    "infographic": {
+      "key_insight": "A quantum game-based readout improves photovoltaic output forecasting by capturing nonlinear patterns in classical reservoir states.",
+      "engineering_relevance": "More accurate and initialization-stable solar power forecasts could support grid scheduling and renewable energy integration.",
+      "method": [
+        "Extract temporal features using two parallel classical reservoirs.",
+        "Encode features as players applying data-driven strategy gates to a shared entangled quantum state.",
+        "Predict photovoltaic output with quantum kernel ridge regression."
+      ],
+      "evidence_signal": "On a real-world solar production dataset across multiple temporal distribution splits, the model outperformed linear and classical RBF readouts and reduced reservoir initialization instability.",
+      "watch_item": "The abstract does not quantify accuracy gains or establish quantum hardware feasibility and computational cost.",
+      "hashtags": [
+        "#SolarForecasting",
+        "#ReservoirComputing",
+        "#QuantumMachineLearning",
+        "#Photovoltaics",
+        "#RenewableEnergy"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-10-arxiv-leveraging_quantum_game_readouts_in_reservoir_computing_for_robust_photovoltaic_output_for",
+      "paper_title": "Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting",
+      "paper_date": "2026-12-10",
+      "paper_category": "Degradation and Stability",
+      "generated_at": "2026-12-14T02:59:59",
       "generator": "openai"
     }
   },
@@ -452,23 +452,23 @@
         "url": "https://arxiv.org/pdf/2612.13390v1"
       }
     ],
-    "score": 61,
+    "score": 56,
     "infographic": {
-      "key_insight": "Machine-learning-accelerated crystal structure prediction uncovered eight low-energy CuBiSeCl₂ polymorphs, including promising lead-free photovoltaic absorber candidates.",
-      "engineering_relevance": "Exploring alternative CuBiSeCl₂ crystal phases could expand absorber options for solar cells, although device performance remains untested.",
+      "key_insight": "Machine-learning-accelerated crystal structure prediction uncovered eight previously unreported low-energy CuBiSeCl₂ polymorphs, including promising lead-free photovoltaic absorber candidates.",
+      "engineering_relevance": "Polymorph selection could enable CuBiSeCl₂ absorbers with visible-light absorption and band gaps of 1.10–1.22 eV, while a polar phase offers spintronic potential.",
       "method": [
-        "Generate structures using symmetry-constrained random crystal structure prediction.",
+        "Generate candidate crystals through symmetry-constrained random structure prediction.",
         "Accelerate exploration with a foundation machine-learning interatomic potential.",
-        "Validate structures and assess electronic and optical properties using density functional theory."
+        "Validate structures and assess optoelectronic properties using density functional theory."
       ],
-      "evidence_signal": "The workflow recovered experimental Pnma and identified eight previously unreported polymorphs within 100 meV/atom; Cmc2₁ and P2₁2₁2₁ have predicted direct and indirect gaps of 1.22 and 1.10 eV, respectively, with symmetry-allowed band-edge transitions and visible-range absorption.",
-      "watch_item": "Low computed relative energies and favorable optical properties do not establish phase synthesizability, operational stability, or solar-cell efficiency.",
+      "evidence_signal": "The workflow recovered experimental Pnma and identified eight new polymorphs within 100 meV/atom; Cmc2₁ and P2₁2₁2₁ showed calculated direct and indirect gaps of 1.22 and 1.10 eV, respectively.",
+      "watch_item": "Predicted absorber potential is not demonstrated solar-cell performance; synthesis, phase stability, and device validation remain necessary.",
       "hashtags": [
         "#AIForMaterials",
         "#CrystalStructurePrediction",
         "#LeadFreePhotovoltaics",
         "#Chalcohalides",
-        "#SolarCellMaterials"
+        "#SolarCellResearch"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -476,60 +476,7 @@
       "paper_title": "Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties",
       "paper_date": "2026-12-08",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:29",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-10-arxiv-all_optical_physical_reservoir_computing_across_nine_decades_of_time_enabled_by_hybrid_per",
-    "arxiv_id": "2612.17082v1",
-    "date": "2026-12-10",
-    "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
-    "authors": "Philipp Kollenz, Lissy Phung, Moritz Lang, Felix Deschler",
-    "abstract": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities. Here, we show that this history dependence can support full all-optical reservoir computing across an exceptionally wide temporal range. Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude in time, a far broader range than previously reported for physical reservoirs. We describe the reservoir dynamics with a phenomenological model of parallel linear filters followed by a static nonlinearity, and find high-order interactions beyond first- and second-order expansions. The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz and solves the NARMA2 task with an error below 7x10-2 between 1 - 1000 Hz. Using our model as a digital twin for reservoir evolution, we demonstrate input encoding optimization on benchmark data for spoken-digit recognition, achieving 83% accuracy. Our all-optical inexpensive hardware with exceptional memory bandwidth, together with a full digital model for rapid implementation on any data set, unlocks excited state reservoirs for neuromorphic edge computing.",
-    "category": "Perovskite Solar Cells",
-    "source": "arXiv",
-    "published": "2026-12-10T16:52:23Z",
-    "updated": "2026-12-10T16:52:23Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.17082v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.17082v1"
-      }
-    ],
-    "score": 59,
-    "infographic": {
-      "key_insight": "History-dependent photoluminescence in hybrid perovskites enables all-optical reservoir computing with dynamics spanning nine orders of magnitude in time.",
-      "engineering_relevance": "This work repurposes perovskite opto-ionic behavior for neuromorphic computing rather than demonstrating improved solar-cell performance.",
-      "method": [
-        "Use a perovskite microcrystal–polymer composite as an optically driven reservoir.",
-        "Exploit carrier trapping, defect screening and ion migration to generate memory-rich photoluminescence.",
-        "Model dynamics with parallel linear filters and a static nonlinearity, then optimize input encoding using a digital twin."
-      ],
-      "evidence_signal": "The abstract reports 3.5 bits of transient memory from 10 Hz to 1 MHz, NARMA2 error below 0.07 at 1–1000 Hz, and 83% spoken-digit recognition accuracy using digital-twin-based encoding optimization.",
-      "watch_item": "Long-term stability and device-to-device reproducibility of the opto-ionic response remain implementation concerns not resolved in the abstract.",
-      "hashtags": [
-        "#Perovskites",
-        "#ReservoirComputing",
-        "#OpticalComputing",
-        "#OptoIonics",
-        "#NeuromorphicComputing"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-arxiv-all_optical_physical_reservoir_computing_across_nine_decades_of_time_enabled_by_hybrid_per",
-      "paper_title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
-      "paper_date": "2026-12-10",
-      "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:31",
+      "generated_at": "2026-12-14T03:00:01",
       "generator": "openai"
     }
   },
@@ -567,14 +514,14 @@
         "Combine measurements with optical modeling to extract depth-dependent external emission contributions.",
         "Compare nominally similar devices and structures with and without a PCBM electron-transport layer."
       ],
-      "evidence_signal": "Extracted profiles distinguish bulk and interfacial losses across devices, while PCBM-associated quenching throughout the absorber is consistent with efficient carrier transport across its thickness.",
-      "watch_item": "Depth profiles depend on optical modeling, and luminescence quenching must be interpreted alongside carrier extraction rather than automatically assigned to harmful recombination.",
+      "evidence_signal": "Extracted profiles reveal device-to-device differences in bulk efficiency and interfacial losses, while adding PCBM produces absorber-wide luminescence quenching consistent with efficient carrier transport.",
+      "watch_item": "Depth profiles rely on optical modeling, and luminescence quenching must be interpreted alongside carrier extraction rather than assumed to indicate harmful recombination.",
       "hashtags": [
         "#PerovskiteSolarCells",
-        "#SpatialLuminescence",
-        "#NonradiativeRecombination",
+        "#Photoluminescence",
         "#InterfaceEngineering",
-        "#DeviceOptimization"
+        "#CarrierTransport",
+        "#Photovoltaics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -582,7 +529,113 @@
       "paper_title": "Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency",
       "paper_date": "2026-12-02",
       "paper_category": "Device Optimization",
-      "generated_at": "2026-12-13T03:37:32",
+      "generated_at": "2026-12-14T03:00:03",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-11-arxiv-lattice_energy_reservoirs_in_halide_perovskites_a_nonequilibrium_paradigm_for_emerging_fun",
+    "arxiv_id": "2612.17941v1",
+    "date": "2026-12-11",
+    "title": "Lattice Energy Reservoirs in Halide Perovskites: A Nonequilibrium Paradigm for Emerging Functionalities",
+    "authors": "Xiaoming Wen, Mehri Ghasemi, Xiaotao Hao, Baohua Jia",
+    "abstract": "Metal halide perovskites exhibit an extraordinary range of nonequilibrium phenomena that distinguish them from conventional semiconductors, including slowed hot-carrier cooling, efficient anti-Stokes photoluminescence, dynamic defect tolerance, variable long carrier lifetimes, light-soaking effects, persistent structural polarization, and long-lived memory responses. Although these phenomena are commonly interpreted through distinct physical mechanisms, their coexistence over timescales spanning more than twelve orders of magnitude suggests a broader nonequilibrium picture that remains to be fully established. In this Perspective, we discuss the emerging concept of lattice energy reservoirs (LERs) as a framework for understanding how energy can be transiently stored within the lattice and dynamically exchanged with electronic, phononic, ionic, and structural degrees of freedom. We examine how this nonequilibrium energy storage may provide a common physical basis for a wide range of unusual optoelectronic behaviors, while highlighting the experimental evidence, open questions, and opportunities for future investigation. Beyond offering new insights into the fundamental physics of halide perovskites, the LER framework suggests a new class of dynamic material functionalities, including adaptive optoelectronic responses, history-dependent carrier dynamics, and lattice-assisted energy management, providing new opportunities for designing next-generation optoelectronic materials and devices.",
+    "category": "Perovskite Solar Cells",
+    "source": "arXiv",
+    "published": "2026-12-11T03:52:02Z",
+    "updated": "2026-12-11T03:52:02Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.17941v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.17941v1"
+      }
+    ],
+    "score": 55,
+    "infographic": {
+      "key_insight": "Lattice energy reservoirs may unify unusual halide-perovskite behaviors by transiently storing energy and exchanging it among electronic, phononic, ionic, and structural degrees of freedom.",
+      "engineering_relevance": "Understanding these reservoirs could guide perovskite solar cells and optoelectronic devices with adaptive responses and lattice-assisted energy management.",
+      "method": [
+        "Perspective on the emerging lattice energy reservoir framework.",
+        "Examine links between lattice energy storage and nonequilibrium optoelectronic phenomena.",
+        "Assess experimental evidence, open questions, and future research opportunities."
+      ],
+      "evidence_signal": "The abstract cites phenomena spanning more than twelve orders of magnitude in timescale but reports no new quantitative validation or device benchmarks.",
+      "watch_item": "A common reservoir-based explanation remains a proposed framework requiring further experimental validation before predictive device design.",
+      "hashtags": [
+        "#HalidePerovskites",
+        "#PerovskiteSolarCells",
+        "#LatticeEnergyReservoirs",
+        "#NonequilibriumPhysics",
+        "#Optoelectronics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-11-arxiv-lattice_energy_reservoirs_in_halide_perovskites_a_nonequilibrium_paradigm_for_emerging_fun",
+      "paper_title": "Lattice Energy Reservoirs in Halide Perovskites: A Nonequilibrium Paradigm for Emerging Functionalities",
+      "paper_date": "2026-12-11",
+      "paper_category": "Perovskite Solar Cells",
+      "generated_at": "2026-12-14T03:00:04",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-10-arxiv-all_optical_physical_reservoir_computing_across_nine_decades_of_time_enabled_by_hybrid_per",
+    "arxiv_id": "2612.17082v1",
+    "date": "2026-12-10",
+    "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+    "authors": "Philipp Kollenz, Lissy Phung, Moritz Lang, Felix Deschler",
+    "abstract": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities. Here, we show that this history dependence can support full all-optical reservoir computing across an exceptionally wide temporal range. Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude in time, a far broader range than previously reported for physical reservoirs. We describe the reservoir dynamics with a phenomenological model of parallel linear filters followed by a static nonlinearity, and find high-order interactions beyond first- and second-order expansions. The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz and solves the NARMA2 task with an error below 7x10-2 between 1 - 1000 Hz. Using our model as a digital twin for reservoir evolution, we demonstrate input encoding optimization on benchmark data for spoken-digit recognition, achieving 83% accuracy. Our all-optical inexpensive hardware with exceptional memory bandwidth, together with a full digital model for rapid implementation on any data set, unlocks excited state reservoirs for neuromorphic edge computing.",
+    "category": "Perovskite Solar Cells",
+    "source": "arXiv",
+    "published": "2026-12-10T16:52:23Z",
+    "updated": "2026-12-10T16:52:23Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.17082v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.17082v1"
+      }
+    ],
+    "score": 54,
+    "infographic": {
+      "key_insight": "History-dependent photoluminescence in hybrid perovskites enables all-optical reservoir computing with dynamics spanning nine orders of magnitude in time.",
+      "engineering_relevance": "Perovskite opto-ionic effects often treated as instabilities can instead provide memory and nonlinear processing for neuromorphic edge computing, rather than solar-cell power conversion.",
+      "method": [
+        "Use a perovskite microcrystal–polymer composite as an optically driven reservoir.",
+        "Combine carrier trapping, defect screening and ionic migration to generate multiscale photoluminescence dynamics.",
+        "Model parallel linear filters followed by a static nonlinearity, then optimize input encoding with a digital twin."
+      ],
+      "evidence_signal": "The abstract reports 3.5 bits of transient memory from 10 Hz to 1 MHz, NARMA2 error below 0.07 at 1–1000 Hz, and 83% spoken-digit recognition accuracy using digital-twin-based encoding optimization.",
+      "watch_item": "Long-term stability and device-to-device reproducibility remain implementation concerns not resolved by the abstract's benchmark results.",
+      "hashtags": [
+        "#Perovskites",
+        "#ReservoirComputing",
+        "#OpticalComputing",
+        "#OptoIonics",
+        "#NeuromorphicComputing"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-10-arxiv-all_optical_physical_reservoir_computing_across_nine_decades_of_time_enabled_by_hybrid_per",
+      "paper_title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+      "paper_date": "2026-12-10",
+      "paper_category": "Perovskite Solar Cells",
+      "generated_at": "2026-12-14T03:00:06",
       "generator": "openai"
     }
   },
@@ -614,19 +667,19 @@
     "score": 54,
     "infographic": {
       "key_insight": "PerovAgent autonomously designs surface-capping ligands for halide perovskite nanocrystals while turning search observations into testable chemical design principles.",
-      "engineering_relevance": "The framework could guide ligand selection for perovskite nanocrystal surface engineering, though solar-cell performance was not evaluated in the abstract.",
+      "engineering_relevance": "The framework could guide ligand selection for perovskite nanocrystal surface engineering, but improved solar-cell performance was not demonstrated.",
       "method": [
-        "Use LLM-driven agents to propose and refine ligand chemistries.",
-        "Construct atomistic models and evaluate binding energies with machine-learned interatomic potentials.",
-        "Statistically test design principles, audit confounding, and examine a recurring principle with density functional theory."
+        "Coordinate LLM-driven reasoning with atomistic model construction and machine-learned interatomic potentials.",
+        "Adaptively explore ligand chemistries to improve the binding-energy objective.",
+        "Statistically validate proposed design principles and examine a recurrent principle using density functional theory."
       ],
-      "evidence_signal": "Across 10 independent CsPbBr3-surface campaigns, 19 of 35 principles gained prospective support, seven also passed the confound audit, and DFT reproduced the predicted alkynyl-phosphonate energetic preference.",
-      "watch_item": "Improved computed binding energies do not establish experimental surface stability or device efficiency; most proposed principles did not clear both validation stages.",
+      "evidence_signal": "Across 10 independent CsPbBr3 surface campaigns, 19 of 35 proposed principles received prospective support; seven also passed a confound audit, and DFT reproduced the predicted alkynyl-phosphonate energetic preference.",
+      "watch_item": "Binding-energy optimization and computational validation do not establish experimental ligand stability or device-level benefits.",
       "hashtags": [
-        "#Perovskites",
-        "#AIForScience",
+        "#PerovskiteNanocrystals",
         "#AutonomousDiscovery",
         "#LigandDesign",
+        "#AIForScience",
         "#ComputationalMaterials"
       ],
       "model": "gpt-6.1-sol",
@@ -635,7 +688,7 @@
       "paper_title": "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals",
       "paper_date": "2026-11-25",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:35",
+      "generated_at": "2026-12-14T03:00:08",
       "generator": "openai"
     }
   },
@@ -666,20 +719,20 @@
     ],
     "score": 53,
     "infographic": {
-      "key_insight": "Combining impedance and light-modulation spectroscopies distinguishes recombination from transport losses and reveals how electronic and ionic processes affect perovskite solar cells.",
-      "engineering_relevance": "This diagnostic approach can guide contact and device optimization by identifying whether dynamic losses arise from charge transport or recombination.",
+      "key_insight": "Combining impedance and light-modulation spectroscopies distinguishes recombination from transport losses and clarifies electronic and ionic processes in perovskite solar cells.",
+      "engineering_relevance": "Identifying whether losses arise from recombination or contact-related transport limitations can guide targeted solar-cell optimization.",
       "method": [
         "Combine impedance spectroscopy with intensity-modulated photocurrent and photovoltage measurements.",
-        "Track how each dynamic process changes photocurrent and photovoltage.",
-        "Fit all three techniques simultaneously using device-specific equivalent circuits that explicitly include photogenerated current."
+        "Classify processes by their effects on photocurrent and photovoltage.",
+        "Fit all three techniques simultaneously using equivalent circuits that explicitly include photogenerated current."
       ],
-      "evidence_signal": "Across three devices, including a 24.3%-efficient cell, the measurements identified fast electronic and slow ion-related recombination processes, an additional transport limitation with non-optimized contacts, and ion-related enhanced recombination in a lower-efficiency cell.",
-      "watch_item": "Validation covers only three devices, so broader applicability across perovskite compositions and architectures remains to be established.",
+      "evidence_signal": "Across three devices, including a 24.3%-efficient cell, the measurements identified fast electronic and slow ion-related recombination processes, plus an additional transport limitation in the non-optimized-contact device.",
+      "watch_item": "The study covers only three devices, so broader validation is needed before generalizing process assignments across perovskite architectures.",
       "hashtags": [
         "#PerovskiteSolarCells",
         "#ImpedanceSpectroscopy",
+        "#LightModulationSpectroscopy",
         "#ChargeTransport",
-        "#Recombination",
         "#DeviceOptimization"
       ],
       "model": "gpt-6.1-sol",
@@ -688,7 +741,7 @@
       "paper_title": "Recombination or Transport? Understanding Electronic and Ionic Processes in Perovskite Solar Cells by Combining Impedance and Light-Modulation Spectroscopies",
       "paper_date": "2026-11-29",
       "paper_category": "Device Optimization",
-      "generated_at": "2026-12-13T03:37:36",
+      "generated_at": "2026-12-14T03:00:10",
       "generator": "openai"
     }
   },
@@ -719,20 +772,20 @@
     ],
     "score": 53,
     "infographic": {
-      "key_insight": "Neutron-irradiated CdS/CdTe solar cells show persistent performance losses, while mild illuminated annealing offers partial recovery that peaks before fill-factor degradation dominates.",
-      "engineering_relevance": "Radiation-tolerant CdTe space photovoltaics require coordinated optimization of substrates, absorbers, contacts, and recovery protocols.",
+      "key_insight": "Neutron-irradiated CdS/CdTe solar cells show persistent performance losses after 18 months, while mild illuminated annealing provides partial recovery before prolonged treatment degrades fill factor.",
+      "engineering_relevance": "Radiation-tolerant CdTe space photovoltaics require coordinated optimization of the glass substrate, absorber, and contacts rather than photocurrent recovery alone.",
       "method": [
-        "Irradiated cells for 10–150 min in a 90 kW TRIGA reactor, reaching nominal neutron fluences of 3.3 × 10^14–5.0 × 10^15 n/cm².",
-        "Characterized devices and co-irradiated FTO-coated glass after 18 months of storage.",
-        "Evaluated post-irradiation annealing at 70 °C under one-sun illumination."
+        "Irradiate cells for 10–150 min in a 90 kW TRIGA reactor at nominal neutron fluences of 3.3 × 10^14–5.0 × 10^15 n/cm².",
+        "Characterize device performance and co-irradiated FTO-coated glass transmission after 18 months of storage.",
+        "Evaluate recovery through annealing at 70 °C under one-sun illumination."
       ],
-      "evidence_signal": "FTO-glass transmittance at 500 nm fell from 80% to 50% after 60 min of irradiation; annealed cells reached their highest efficiency after 4 h, with longer annealing substantially degrading fill factor.",
-      "watch_item": "Measurements after 18 months do not resolve immediate irradiation damage or early recovery, and reactor exposure does not reproduce the full space radiation environment.",
+      "evidence_signal": "Glass transmittance at 500 nm fell from 80% to 50% after 60 min of irradiation; annealed cells reached their highest efficiency after 4 h, with longer treatment substantially degrading fill factor.",
+      "watch_item": "The underlying defect mechanisms remain unresolved, and delayed measurements do not establish immediate post-irradiation behavior or in-orbit performance.",
       "hashtags": [
         "#CdTeSolarCells",
-        "#RadiationTolerance",
-        "#SpacePhotovoltaics",
         "#NeutronIrradiation",
+        "#SpacePhotovoltaics",
+        "#RadiationTolerance",
         "#DeviceOptimization"
       ],
       "model": "gpt-6.1-sol",
@@ -741,113 +794,60 @@
       "paper_title": "Persistent Neutron Irradiation Effects and Partial Recovery in Thin-Film CdS/CdTe Solar Cells",
       "paper_date": "2026-11-21",
       "paper_category": "Device Optimization",
-      "generated_at": "2026-12-13T03:37:38",
+      "generated_at": "2026-12-14T03:00:12",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-07-arxiv-polycrystalline_ferroelectric_nanotubes_and_related_functional_materials_from_fabrication",
-    "arxiv_id": "2612.10853v1",
-    "date": "2026-12-07",
-    "title": "Polycrystalline Ferroelectric Nanotubes and Related Functional Materials: From Fabrication to Wearable Electronics",
-    "authors": "Jiyong Hyun, See-eun Tae, Dong Gwon Heo, Jun Yeong Heo, Si Hyeok Yang, Iksoo Jeon",
-    "abstract": "Polycrystalline ferroelectric nanotubes provide a three-dimensional architecture in which radius, wall thickness, and mechanical boundary conditions influence strain, polarization, and domain configurations. This introductory review integrates four complementary research areas. First, we describe template-directed fabrication of polycrystalline nanotubes for investigating curvature, strain gradients, and finite-size effects. Second, we discuss X-ray absorption spectroscopy as a probe of local atomic coordination and ionic displacements. Third, we examine how growth kinetics and compositional control tune the size and emission wavelength of halide perovskite nanocrystals, while ligand chemistry, surface passivation, and encapsulation improve emission efficiency and stability. These insights provide a basis for exploring interfacial charge transfer and light emission in ferroelectric nanotube-nanocrystal hybrids. Finally, we review solution-processed fiber-shaped devices for energy harvesting, storage, light emission, transistor operation, and environmental sensing. The proposed integration of oxide ferroelectrics, optically active nanocrystals, and flexible fiber architectures connects dielectric polarization, interface-controlled charge transfer, and mechanically compliant processing. This review emphasizes that geometry, local structure, and interface chemistry must be considered when translating nanoscale physical properties into wearable electronics.",
+    "id": "2026-12-10-arxiv-a_multidimensionally_tunable_moir_cavity_microscope",
+    "arxiv_id": "2612.17596v1",
+    "date": "2026-12-10",
+    "title": "A Multidimensionally tunable Moiré Cavity Microscope",
+    "authors": "Hamid Pashaei Adl, Marti Struve, Matthias Paul, Christoph Bennenhei, Oleg A. Egorov, Atanu Patra",
+    "abstract": "Moiré lattices provide a powerful route to tailoring the properties of light and matter, yet experimental platforms offering in situ control over moiré geometries remain scarce. Here, we develop an open-access Fabry-Pérot microcavity that enables continuous, high-precision control of lateral displacement, twist angle, and cavity separation between coupled photonic lattices. Real-space and angle-resolved optical micro-spectroscopy reveal the emergence and closure of Su-Schrieffer-Heeger like band gaps under lateral lattice displacement, and a twist-induced transition from delocalized to localized photonic modes. By integrating quasi-two-dimensional halide perovskites into the cavity, we realize reconfigurable moiré potentials supporting moiré polariton modes under ambient conditions, and demonstrate in-situ control of polariton transport via twist-tuning. This multidimensionally tunable platform establishes a versatile route toward room-temperature moiré polariton systems and provides a foundation for exploring emergent many-body phenomena in engineered quantum fluids.",
     "category": "Perovskite Solar Cells",
     "source": "arXiv",
-    "published": "2026-12-07T11:19:01Z",
-    "updated": "2026-12-07T11:19:01Z",
-    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-10T19:44:47Z",
+    "updated": "2026-12-10T19:44:47Z",
+    "primary_category": "cond-mat.other",
     "categories": [
-      "cond-mat.mtrl-sci"
+      "cond-mat.other"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.10853v1"
+        "url": "https://arxiv.org/abs/2612.17596v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.10853v1"
+        "url": "https://arxiv.org/pdf/2612.17596v1"
       }
     ],
-    "score": 48,
+    "score": 49,
     "infographic": {
-      "key_insight": "This review proposes combining ferroelectric nanotubes, light-emitting perovskite nanocrystals, and flexible fibers to connect polarization and interfacial charge transfer with wearable electronics.",
-      "engineering_relevance": "Nanotube geometry, local atomic structure, and interface chemistry offer design levers for mechanically compliant energy and optoelectronic devices.",
+      "key_insight": "A tunable optical microcavity enables in situ control of moiré photonic and perovskite polariton modes through lattice displacement, twist angle, and cavity separation.",
+      "engineering_relevance": "The platform offers reconfigurable control of light localization and polariton transport at room temperature, rather than demonstrating AI methods or solar-cell performance.",
       "method": [
-        "Review template-directed nanotube fabrication and geometry-dependent ferroelectric behavior.",
-        "Discuss X-ray absorption spectroscopy for local coordination and ionic displacements.",
-        "Connect nanocrystal growth and surface control with solution-processed fiber devices."
+        "Build an open-access Fabry–Pérot microcavity with coupled photonic lattices.",
+        "Tune lateral displacement, twist angle, and cavity separation continuously.",
+        "Integrate quasi-two-dimensional halide perovskites and probe modes using optical micro-spectroscopy."
       ],
-      "evidence_signal": "The abstract presents a qualitative review and proposed integration, with no quantitative device benchmarks, solar-cell results, or AI evaluation.",
-      "watch_item": "The proposed hybrid architecture requires validation of interface-controlled charge transfer and stability under wearable operating conditions.",
+      "evidence_signal": "Real-space and angle-resolved measurements reveal displacement-controlled SSH-like band gaps, twist-induced mode localization, and tunable polariton transport under ambient conditions.",
+      "watch_item": "The abstract provides no quantitative tuning ranges, transport metrics, or long-term perovskite stability data.",
       "hashtags": [
-        "#FerroelectricNanotubes",
-        "#PerovskiteNanocrystals",
-        "#WearableElectronics",
-        "#InterfaceEngineering",
-        "#FlexibleDevices"
+        "#MoirePhotonics",
+        "#TunableMicrocavities",
+        "#HalidePerovskites",
+        "#ExcitonPolaritons",
+        "#ReconfigurablePhotonics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-07-arxiv-polycrystalline_ferroelectric_nanotubes_and_related_functional_materials_from_fabrication",
-      "paper_title": "Polycrystalline Ferroelectric Nanotubes and Related Functional Materials: From Fabrication to Wearable Electronics",
-      "paper_date": "2026-12-07",
+      "paper_id": "2026-12-10-arxiv-a_multidimensionally_tunable_moir_cavity_microscope",
+      "paper_title": "A Multidimensionally tunable Moiré Cavity Microscope",
+      "paper_date": "2026-12-10",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:40",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-09-arxiv-the_impact_of_electron_doping_on_the_magnetotransport_of_half_metallic_ca2_xlaxmnruo6_doub",
-    "arxiv_id": "2612.15814v1",
-    "date": "2026-12-09",
-    "title": "The impact of electron doping on the magnetotransport of half-metallic Ca2-xLaxMnRuO6 double-perovskites",
-    "authors": "A. G. Silva, L. S. I. Veiga, M. Delgado-Jaime, H. V. S. Pessoni, M. Boldrin, M. R. Soares",
-    "abstract": "We present a comprehensive investigation of the structural, electronic, and magnetic properties of the Ca2-xLaxMnRuO6 (x = 0, 0.5, 1.0) double perovskites. Ca2MnRuO6 exhibits half-metallic behavior, in which antiferromagnetic coupling between Mn and Ru gives rise to ferrimagnetism below 206 K, while electrical transport measurements reveal intergrain tunneling magnetoresistance. Substitution of 25% of Ca2+ with La3+ primarily increases the electronic occupation of the Mn 3d states, resulting in a remarkable enhancement of Tc while preserving full spin polarization. Further electron doping increases the occupation of Mn 3d states but leads to a significant reduction in Tc and the suppression of spin-polarized conductivity. Consequently, CaLaMnRuO6 transitions into a non-half-metallic state with narrow-gap insulating behavior. Our results indicate that, despite carrier injection into the transition-metal sublattices, La substitution drives a crossover from a wide-bandwidth to a narrow-bandwidth regime. This behavior highlights the crucial role of Mn e_g--Ru t_{2g} orbital hybridization in determining the magnetotransport response and Fermi-level spin polarization across this series.",
-    "category": "Perovskite Solar Cells",
-    "source": "arXiv",
-    "published": "2026-12-09T21:36:47Z",
-    "updated": "2026-12-09T21:36:47Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.15814v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.15814v1"
-      }
-    ],
-    "score": 47,
-    "infographic": {
-      "key_insight": "Moderate La electron doping enhances the magnetic ordering temperature of Ca2MnRuO6 while preserving full spin polarization, whereas heavier doping suppresses spin-polarized conductivity and produces a narrow-gap insulating state.",
-      "engineering_relevance": "These double perovskites offer composition-sensitive control of spin-dependent transport for potential spintronic applications, rather than demonstrated solar-cell functionality.",
-      "method": [
-        "Compare Ca2-xLaxMnRuO6 at x = 0, 0.5, and 1.0.",
-        "Investigate structural, electronic, and magnetic properties.",
-        "Measure electrical transport and examine orbital hybridization."
-      ],
-      "evidence_signal": "The abstract reports ferrimagnetism below 206 K and intergrain tunneling magnetoresistance in Ca2MnRuO6, enhanced Tc at x = 0.5, and loss of half-metallicity at x = 1.0.",
-      "watch_item": "The abstract provides no photovoltaic or AI evaluation, and the nonmonotonic doping response cautions against assuming that greater carrier injection improves performance.",
-      "hashtags": [
-        "#DoublePerovskites",
-        "#ElectronDoping",
-        "#Spintronics",
-        "#HalfMetallicity",
-        "#Magnetotransport"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-09-arxiv-the_impact_of_electron_doping_on_the_magnetotransport_of_half_metallic_ca2_xlaxmnruo6_doub",
-      "paper_title": "The impact of electron doping on the magnetotransport of half-metallic Ca2-xLaxMnRuO6 double-perovskites",
-      "paper_date": "2026-12-09",
-      "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:42",
+      "generated_at": "2026-12-14T03:00:14",
       "generator": "openai"
     }
   },
@@ -879,18 +879,18 @@
     ],
     "score": 46,
     "infographic": {
-      "key_insight": "CuI (111) surface reconstructions tune stability and electronic quality: Cu vacancies avoid gap states, while I trimers are favored under I-rich conditions but introduce potential recombination centers.",
-      "engineering_relevance": "Controlling growth conditions could improve CuI hole-transport interfaces and guide encapsulation strategies for photovoltaics and transparent electronics.",
+      "key_insight": "CuI (111) surface reconstructions control stability and electronic quality: Cu vacancies yield a gap-state-free surface, while I trimers are favored under I-rich conditions but introduce localized mid-gap states.",
+      "engineering_relevance": "Controlling CuI growth conditions could improve hole-transport interfaces and guide encapsulation strategies for transparent electronics and photovoltaic devices.",
       "method": [
-        "Density functional theory of polar CuI (111) surfaces",
-        "Comparison of Cu- and I-terminated vacancy and trimer reconstructions",
-        "Analysis of surface energies, electronic states, and work functions"
+        "Density functional theory calculations of polar CuI (111) surfaces.",
+        "Comparison of vacancy and trimer reconstructions on Cu- and I-terminated surfaces.",
+        "Evaluation of surface energies, electronic states, and work functions."
       ],
-      "evidence_signal": "Calculations predict nearly equal vacancy-reconstruction surface energies under Cu-rich conditions and work functions spanning 4.34–4.70 eV.",
-      "watch_item": "The abstract reports computational predictions, not experimental validation of oxygen resistance or device performance.",
+      "evidence_signal": "Calculations find nearly equal surface energies for Cu- and I-vacancy reconstructions in the Cu-rich limit and work functions spanning 4.34 eV for the Cu-vacancy surface to 4.70 eV for the I-trimer surface.",
+      "watch_item": "The abstract reports computational predictions, not experimental validation of device performance or oxygen-induced degradation.",
       "hashtags": [
         "#CuI",
-        "#SurfaceEngineering",
+        "#SurfaceReconstruction",
         "#DensityFunctionalTheory",
         "#HoleTransport",
         "#Photovoltaics"
@@ -901,7 +901,7 @@
       "paper_title": "Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function",
       "paper_date": "2026-12-02",
       "paper_category": "Degradation and Stability",
-      "generated_at": "2026-12-13T03:37:44",
+      "generated_at": "2026-12-14T03:00:15",
       "generator": "openai"
     }
   },
@@ -932,15 +932,15 @@
     ],
     "score": 46,
     "infographic": {
-      "key_insight": "Machine-learned molecular dynamics predicts that approximately 0.5% tensile strain drives MAPbI₃ from tetragonal to cubic symmetry at 300 K while retaining preferential molecular orientations.",
-      "engineering_relevance": "Finite-temperature strain modeling can guide epitaxial design of perovskite absorbers by predicting phase stability and band-gap shifts.",
+      "key_insight": "Machine-learned molecular dynamics predicts that about 0.5% biaxial tensile strain drives MAPbI₃ from tetragonal to cubic at 300 K while blue-shifting its band gap.",
+      "engineering_relevance": "Finite-temperature strain modeling can guide epitaxial design of perovskite absorbers where static calculations miss dynamic structural and optical responses.",
       "method": [
         "Train machine-learned force fields on-the-fly using DFT.",
-        "Run nanosecond-scale bulk and free-standing slab simulations with fixed in-plane lattice vectors.",
-        "Average band gaps over molecular-dynamics snapshots."
+        "Run nanosecond-long bulk and free-standing slab simulations with fixed in-plane lattice vectors.",
+        "Track lattice ratios, octahedral tilts, and band gaps averaged over MD snapshots."
       ],
-      "evidence_signal": "The predicted transition and tensile-strain band-gap blue shift agree with reported experiments, while bulk and slab models show consistent trends.",
-      "watch_item": "Static averaged structures predict the opposite band-gap trend, so reliable strain engineering requires finite-temperature ensemble sampling.",
+      "evidence_signal": "The predicted transition and band-gap blue shift agree with reported experimental trends, while bulk and slab models show consistent strain responses.",
+      "watch_item": "Static averaged structures predict the opposite band-gap trend, making finite-temperature ensemble sampling essential for reliable strain-design predictions.",
       "hashtags": [
         "#PerovskiteSolarCells",
         "#MachineLearnedForceFields",
@@ -954,60 +954,7 @@
       "paper_title": "Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics",
       "paper_date": "2026-11-23",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:46",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-08-arxiv-doping_controlled_bulk_photovoltaic_effect_in_noncentrosymmetric_two_dimensional_semicondu",
-    "arxiv_id": "2612.13149v1",
-    "date": "2026-12-08",
-    "title": "Doping-controlled bulk photovoltaic effect in noncentrosymmetric two-dimensional semiconductors",
-    "authors": "Xixiang Zhang, Fu Li, Shengqiao Wang, Harish K. Singh, Yuhao Fu, Hongbin Zhang",
-    "abstract": "Chemical substitution provides a promising route to engineer nonlinear photocurrents in noncentrosymmetric materials, yet its influence on the distinct microscopic mechanisms governing shift and injection currents remains insufficiently understood. Here, we systematically investigate the bulk photovoltaic responses of two-dimensional Cu$_{2-x}$Ag$_x$Bi$_2$S$_4$ using first-principles calculations. We demonstrate that isovalent Ag substitution substantially modifies both shift and circular injection currents, accompanied by pronounced redshifts of their spectral peaks. At $x=0.4$, the shift current conductivity reaches $778.3~μ\\mathrm{A}/\\mathrm{V}^2$ at $0.17~\\mathrm{eV}$, representing an $86.4\\%$ enhancement over the pristine monolayer, while the injection current increases by $33.1\\%$ to $60.1\\times10^9~\\mathrm{A}\\,\\mathrm{V}^{-2}\\,\\mathrm{s}^{-1}$. Momentum-resolved analyses reveal that both enhancements originate predominantly from strengthened positive contributions near the Brillouin-zone center. Orbital-projected electronic structures and optical-transition analyses reveal a redistribution of low-energy interband transitions upon Ag substitution, providing microscopic insight into the distinct evolution of the two photocurrent mechanisms. Our findings establish isovalent alloying as a promising strategy for tailoring nonlinear photocurrent responses in two-dimensional noncentrosymmetric semiconductors.",
-    "category": "AI solar cells",
-    "source": "arXiv",
-    "published": "2026-12-08T13:17:44Z",
-    "updated": "2026-12-08T13:17:44Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.13149v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.13149v1"
-      }
-    ],
-    "score": 44,
-    "infographic": {
-      "key_insight": "Isovalent Ag substitution strengthens and redshifts shift and circular injection photocurrents in noncentrosymmetric two-dimensional Cu₂₋ₓAgₓBi₂S₄.",
-      "engineering_relevance": "Alloy composition offers a materials-design lever for tuning low-energy nonlinear photovoltaic responses, rather than a demonstrated improvement in solar-cell efficiency.",
-      "method": [
-        "First-principles calculations of Ag-substituted monolayers.",
-        "Momentum-resolved analysis of shift and injection currents.",
-        "Orbital-projected electronic structures and optical-transition analysis."
-      ],
-      "evidence_signal": "At x = 0.4, calculated shift-current conductivity reaches 778.3 μA/V² at 0.17 eV (+86.4%), while injection-current response reaches 60.1 × 10⁹ A V⁻² s⁻¹ (+33.1%) relative to the pristine monolayer.",
-      "watch_item": "The abstract reports computational predictions, not experimental validation, device efficiency measurements, or an AI-based method.",
-      "hashtags": [
-        "#BulkPhotovoltaicEffect",
-        "#2DMaterials",
-        "#AlloyEngineering",
-        "#FirstPrinciples",
-        "#Photovoltaics"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-08-arxiv-doping_controlled_bulk_photovoltaic_effect_in_noncentrosymmetric_two_dimensional_semicondu",
-      "paper_title": "Doping-controlled bulk photovoltaic effect in noncentrosymmetric two-dimensional semiconductors",
-      "paper_date": "2026-12-08",
-      "paper_category": "AI solar cells",
-      "generated_at": "2026-12-13T03:37:47",
+      "generated_at": "2026-12-14T03:00:17",
       "generator": "openai"
     }
   },
@@ -1038,20 +985,20 @@
     ],
     "score": 44,
     "infographic": {
-      "key_insight": "Computational predictions identify two stable helium-bearing Mg-silicates that trap helium in pressure-created cavities without direct chemical bonding.",
-      "engineering_relevance": "The findings could inform models of helium storage in planetary interiors; this research concerns high-pressure mineral physics, not solar cells.",
+      "key_insight": "Computational predictions identify two stable helium-bearing magnesium silicates that trap helium in pressure-generated cavities without direct chemical bonding.",
+      "engineering_relevance": "The findings could inform planetary-interior models of helium storage in dense silicates, rather than solar-cell engineering.",
       "method": [
         "Machine learning-accelerated crystal structure searches",
-        "First-principles calculations of structure and stability",
-        "Quasi-harmonic free-energy calculations of thermal effects"
+        "First-principles stability and structural calculations",
+        "Quasi-harmonic free-energy analysis of thermal effects"
       ],
-      "evidence_signal": "Calculations predict stable Mg₂SiO₄He and Mg₂SiO₄He₂ phases within 250–930 GPa at 0 K, with thermal effects lowering the stability threshold toward 135 GPa and volume reduction dominating stabilization at increasing pressure.",
-      "watch_item": "The phases are computational predictions; experimental confirmation and helium incorporation kinetics under planetary conditions remain unresolved.",
+      "evidence_signal": "Calculations predict stable Mg₂SiO₄He and Mg₂SiO₄He₂ phases within 250–930 GPa at 0 K, with thermal effects lowering the stability threshold toward 135 GPa.",
+      "watch_item": "The abstract reports computational predictions, not experimental confirmation of helium incorporation under planetary-interior conditions.",
       "hashtags": [
-        "#HighPressurePhysics",
-        "#HeliumTrapping",
-        "#PlanetaryInteriors",
         "#ComputationalMaterials",
+        "#HighPressurePhysics",
+        "#PlanetaryInteriors",
+        "#HeliumTrapping",
         "#MachineLearning"
       ],
       "model": "gpt-6.1-sol",
@@ -1060,7 +1007,60 @@
       "paper_title": "Helium Trapping in Mg-Silicates at Multi-Megabar Pressures",
       "paper_date": "2026-12-04",
       "paper_category": "Perovskite Solar Cells",
-      "generated_at": "2026-12-13T03:37:49",
+      "generated_at": "2026-12-14T03:00:19",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-03-arxiv-the_transition_metal_oxide_nanogenerator_landscape_materials_mechanisms_and_applications",
+    "arxiv_id": "2612.05139v1",
+    "date": "2026-12-03",
+    "title": "The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications",
+    "authors": "Smita Chaturvedi, Shivshankar Jokare, Shruti Kharadkar",
+    "abstract": "Transition metal oxides (TMOs) are attractive materials for mechanical energy harvesting because of their strong electromechanical properties, tunable surface chemistry, high dielectric permittivity and compatibility with flexible substrates. This review covers TMO-based piezoelectric (PENG) and triboelectric (TENG) nanogenerators, including TiO$_2$, ZnO, BaTiO$_3$, Fe$_2$O$_3$/Fe$_3$O$_4$, MnO$_2$, SnO$_2$, Zn$_3$V$_2$O$_8$, WO$_3$, CoFe$_2$O$_4$@BaTiO$_3$, SrTiO$_3$, BNT, CBTO, BiFeO$_3$, V$_2$O$_5$, NiO/NiO-CuO and double perovskites, among others. The review first sets out cross-cutting engineering strategies (nanostructure control, surface functionalization, polymer composites and domain engineering) that govern performance across all TMO systems, and then discusses individual materials. Working mechanisms, performance metrics and application demonstrations are covered, including wearable health monitoring, self-powered sensing, drug delivery, corrosion protection and luminescent devices. Comparative tables summarise materials parameters, device performance, synthesis routes, durability and figures of merit as a design reference. Challenges and future directions are assessed, including humidity stability, scalable manufacturing, biocompatibility and machine-learning-guided materials discovery.",
+    "category": "Perovskite Solar Cells",
+    "source": "arXiv",
+    "published": "2026-12-03T07:21:42Z",
+    "updated": "2026-12-03T07:21:42Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.05139v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.05139v1"
+      }
+    ],
+    "score": 44,
+    "infographic": {
+      "key_insight": "This review examines transition metal oxide nanogenerators for mechanical energy harvesting, not AI-driven solar cells.",
+      "engineering_relevance": "Tunable oxide materials and flexible composites support piezoelectric and triboelectric devices for wearable monitoring and self-powered sensing.",
+      "method": [
+        "Review oxide materials and piezoelectric/triboelectric mechanisms.",
+        "Compare nanostructure control, surface functionalization, polymer composites and domain engineering.",
+        "Summarize synthesis routes, device performance, durability and applications."
+      ],
+      "evidence_signal": "The abstract describes comparative tables of material parameters, performance and figures of merit, but reports no quantitative results.",
+      "watch_item": "Humidity stability and scalable manufacturing remain challenges for practical deployment.",
+      "hashtags": [
+        "#Nanogenerators",
+        "#TransitionMetalOxides",
+        "#EnergyHarvesting",
+        "#Piezoelectricity",
+        "#Triboelectricity"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-03-arxiv-the_transition_metal_oxide_nanogenerator_landscape_materials_mechanisms_and_applications",
+      "paper_title": "The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications",
+      "paper_date": "2026-12-03",
+      "paper_category": "Perovskite Solar Cells",
+      "generated_at": "2026-12-14T03:00:21",
       "generator": "openai"
     }
   }

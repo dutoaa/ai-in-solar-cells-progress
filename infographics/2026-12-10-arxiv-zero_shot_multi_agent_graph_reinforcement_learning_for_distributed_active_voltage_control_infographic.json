@@ -1,16 +1,16 @@
 {
-  "key_insight": "ZeMAG enables zero-shot voltage control across distribution networks by addressing observation, action-range, and loading-scale mismatches rather than network structure alone.",
-  "engineering_relevance": "The approach could reduce network-specific simulator development and retraining for distributed voltage control using photovoltaic inverters.",
+  "key_insight": "ZeMAG enables zero-shot voltage control across distribution networks by addressing differences in observation scales, action ranges, and loading relative to inverter capacity.",
+  "engineering_relevance": "The approach could reduce network-specific simulation and retraining for distributed voltage control using photovoltaic inverters.",
   "method": [
     "Use an inductive graph policy that observes each agent’s local control zone.",
     "Express observations relative to zone-specific references and retain the training action range.",
-    "Reduce excessive commands with a model-free, self-calibrating gain driven by online voltage feedback."
+    "Apply a model-free, self-calibrating gain to reduce excessive commands using online voltage feedback."
   ],
-  "evidence_signal": "Across 33-, 141-, and 322-bus networks with 6–38 agents, ZeMAG transferred zero-shot in all six directions; transfers between the two larger networks matched or exceeded every target-trained baseline.",
-  "watch_item": "The abstract reports evaluation on three networks, leaving field robustness and voltage safety during online gain calibration unestablished.",
+  "evidence_signal": "Tests on 33-, 141-, and 322-bus networks with 6–38 agents achieved zero-shot transfer in all six directions; transfers between the two larger networks matched or exceeded every baseline trained on the target network.",
+  "watch_item": "Evidence is limited to the three evaluated networks; field robustness and the safety of online gain calibration require further validation.",
   "hashtags": [
-    "#GraphReinforcementLearning",
-    "#MultiAgentSystems",
+    "#MultiAgentRL",
+    "#GraphLearning",
     "#VoltageControl",
     "#SolarIntegration",
     "#ZeroShotTransfer"
@@ -21,6 +21,6 @@
   "paper_title": "Zero-Shot Multi-Agent Graph Reinforcement Learning for Distributed Active Voltage Control",
   "paper_date": "2026-12-10",
   "paper_category": "AI solar cells",
-  "generated_at": "2026-12-13T03:37:22",
+  "generated_at": "2026-12-14T02:59:52",
   "generator": "openai"
 }
