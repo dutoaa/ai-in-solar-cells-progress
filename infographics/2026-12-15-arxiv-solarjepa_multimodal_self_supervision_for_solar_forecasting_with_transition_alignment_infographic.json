@@ -1,19 +1,19 @@
 {
-  "key_insight": "SolarJEPA learns links between cloud dynamics and subsequent solar-state changes to improve short-term irradiance and photovoltaic power forecasting.",
-  "engineering_relevance": "The framework could support photovoltaic operations by improving forecasts when inputs are missing or models are transferred across sites.",
+  "key_insight": "SolarJEPA learns cloud dynamics relevant to future irradiance and photovoltaic power changes by aligning visual representations with subsequent solar state transitions.",
+  "engineering_relevance": "The approach could improve short-term solar forecasting when sensor inputs are missing or models are transferred between sites.",
   "method": [
-    "Use multimodal self-supervision to learn from visual cloud observations and numerical solar measurements.",
-    "Condition latent-state prediction on cloud dynamics and align cloud representations with subsequent solar-state transitions.",
+    "Use a multimodal joint embedding predictive architecture to learn solar state evolution.",
+    "Condition latent prediction on cloud dynamics and align cloud representations with future solar transitions.",
     "Temporally weight nearby cloud–transition pairs to reduce noise from uncertain response delays."
   ],
-  "evidence_signal": "The abstract reports advantages on three benchmarks covering full-modality forecasting, missing-input forecasting, and cross-site transfer, but provides no quantitative results.",
-  "watch_item": "Temporal weighting reduces alignment noise but does not establish causal cloud effects; robustness to site-specific response delays needs validation.",
+  "evidence_signal": "Experiments on three benchmarks report advantages in full-modality forecasting, missing-input forecasting, and cross-site transfer, but the abstract provides no numerical results.",
+  "watch_item": "Alignment-window and temporal-weighting choices may affect robustness to site-specific cloud-to-solar response delays.",
   "hashtags": [
     "#SolarForecasting",
     "#Photovoltaics",
     "#SelfSupervisedLearning",
     "#MultimodalAI",
-    "#JEPA"
+    "#SolarJEPA"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment",
   "paper_date": "2026-12-15",
   "paper_category": "Device Optimization",
-  "generated_at": "2026-12-16T05:26:44",
+  "generated_at": "2026-12-16T20:39:05",
   "generator": "openai"
 }

@@ -1,19 +1,19 @@
 {
-  "key_insight": "Dynamic operating envelopes can coordinate residential flexibility across MV–LV networks while limiting network violations and protecting customer comfort.",
-  "engineering_relevance": "The framework lets aggregators schedule photovoltaics, heat pumps, and shiftable loads without accessing detailed LV network models.",
+  "key_insight": "Dynamic operating envelopes coordinate distribution operators and residential aggregators to deliver flexibility while respecting network constraints.",
+  "engineering_relevance": "The framework supports network-aware scheduling of residential solar PV, heat pumps, and shiftable loads without sharing detailed LV network models with aggregators.",
   "method": [
-    "The DNO sets customer-level operating envelopes and a flexibility request at the point of common coupling.",
-    "Latin hypercube sampling and convex hulls define envelopes; directional error metrics distinguish unsafe overestimation from conservative underestimation.",
-    "The aggregator schedules resources within envelopes, followed by sensitivity-based refinement."
+    "Construct customer-level active–reactive power envelopes as convex hulls of Latin hypercube samples.",
+    "Coordinate MV–LV optimisation and schedule residential resources within envelopes to track a flexibility request.",
+    "Measure inward and outward envelope errors and apply sensitivity-based refinement."
   ],
   "evidence_signal": "Evaluation on an integrated IEEE 33-bus MV network and 83-customer LV feeder showed close request tracking, reduced rebound, preserved thermal comfort, and no observed LV voltage violations after refinement.",
-  "watch_item": "Initial envelope-constrained scheduling still produced undervoltage violations; the studied case required refinement, and broader reliability remains unestablished.",
+  "watch_item": "The initial envelope-constrained schedule retained undervoltage violations, so envelope feasibility requires careful validation and refinement beyond the studied case.",
   "hashtags": [
     "#DynamicOperatingEnvelopes",
-    "#GridFlexibility",
-    "#DistributedEnergyResources",
     "#DistributionNetworks",
-    "#EnergyOptimization"
+    "#EnergyFlexibility",
+    "#SolarPV",
+    "#GridOptimization"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Hierarchical Coordination for Flexibility Services Provision Using Dynamic Operating Envelopes in Integrated MV-LV Distribution Networks",
   "paper_date": "2026-12-14",
   "paper_category": "Device Optimization",
-  "generated_at": "2026-12-16T05:26:49",
+  "generated_at": "2026-12-16T20:39:12",
   "generator": "openai"
 }
