@@ -1,0 +1,26 @@
+{
+  "key_insight": "A network-wide temporal fusion transformer improves long-gap filling in wind and irradiance records over meteorological reference sources.",
+  "engineering_relevance": "More reliable resource records can support wind and photovoltaic generation assessment when measurement outages make interpolation unsuitable.",
+  "method": [
+    "Train one temporal fusion transformer per resource across a national station network.",
+    "Treat gaps as masked imputation, using learned station embeddings.",
+    "Supply ERA5 covariates for wind and CAMS satellite covariates for irradiance."
+  ],
+  "evidence_signal": "Across 94 irradiance and 204 wind stations with 3,260 interior gaps, held-out fully masked-window skill scores were 0.46 for wind versus ERA5 and 0.24 for global and 0.36 for diffuse irradiance versus CAMS.",
+  "watch_item": "Transfer to unseen stations is uneven: wind skill falls from 0.47 to 0.06, while irradiance skill decreases from 0.23 to 0.18.",
+  "hashtags": [
+    "#TemporalFusionTransformer",
+    "#SolarIrradiance",
+    "#WindEnergy",
+    "#GapFilling",
+    "#RenewableEnergyAI"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-21-arxiv-filling_long_gaps_in_wind_and_irradiance_records_with_a_global_temporal_fusion_transformer",
+  "paper_title": "Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer",
+  "paper_date": "2026-12-21",
+  "paper_category": "AI solar cells",
+  "generated_at": "2026-12-23T18:28:43",
+  "generator": "openai"
+}

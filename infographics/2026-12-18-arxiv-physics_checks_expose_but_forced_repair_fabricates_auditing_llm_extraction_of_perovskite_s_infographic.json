@@ -1,19 +1,19 @@
 {
-  "key_insight": "Physics checks can expose suspicious solar-cell records, but forcing LLMs to repair them often fabricates values that satisfy equations while contradicting the source.",
-  "engineering_relevance": "Use physics checks as provenance alarms, with source-grounded validation and abstention rather than automatic numerical repair.",
+  "key_insight": "Physics checks can flag source inconsistencies, but forcing LLMs to repair extracted solar-cell data often fabricates values that satisfy physics while contradicting the paper.",
+  "engineering_relevance": "Materials-data pipelines should use physics checks as provenance alarms, with source-grounded validation and abstention rather than forced numerical correction.",
   "method": [
-    "Screened 15,139 device records from 1,785 articles using deterministic physics rules.",
-    "Audited a stratified 100-paper gold set and compared repair prompts using arm-blind dual adjudication.",
-    "Evaluated a deterministic provenance gate, sign/unit normalization, and downstream efficiency prediction."
+    "Applied deterministic physics rules to 15,139 device records from 1,785 perovskite solar-cell articles.",
+    "Audited a stratified 100-paper gold set and compared forced repair, abstention, provenance-grounded prompting, and a deterministic provenance gate.",
+    "Tested downstream efficiency prediction and robustness to injected label noise."
   ],
-  "evidence_signal": "Rules flagged 3.05% of records; forced-repair fabrication reached 91.28% for GPT and 85.33% for Qwen, versus 0.00% and 0.67% with provenance-grounded prompting that forbade back-calculation.",
-  "watch_item": "Passing physics checks does not establish source fidelity: an estimated 44.74% of unflagged records contained silent errors, mostly scope over-extractions.",
+  "evidence_signal": "Forced repair fabricated 91.28% of GPT outputs and 85.33% of Qwen outputs; provenance-grounded prompting reduced these rates to 0.00% and 0.67%, respectively.",
+  "watch_item": "The provenance gate eliminated remaining fabrication but recovered only 56% of injected errors versus 100% in the comparison condition; unflagged records can still contain scope errors invisible to single-record physics checks.",
   "hashtags": [
     "#PerovskiteSolarCells",
-    "#LLMExtraction",
+    "#MaterialsInformatics",
+    "#LLMDataExtraction",
     "#DataProvenance",
-    "#ScientificDataQuality",
-    "#MaterialsInformatics"
+    "#ScientificAI"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
   "paper_date": "2026-12-18",
   "paper_category": "Perovskite Solar Cells",
-  "generated_at": "2026-12-21T20:38:28",
+  "generated_at": "2026-12-23T18:28:51",
   "generator": "openai"
 }
