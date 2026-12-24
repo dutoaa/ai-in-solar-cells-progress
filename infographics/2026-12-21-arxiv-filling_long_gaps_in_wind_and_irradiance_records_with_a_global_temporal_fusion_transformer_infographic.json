@@ -1,18 +1,18 @@
 {
-  "key_insight": "A network-wide temporal fusion transformer improves long-gap filling in wind and irradiance records over meteorological reference sources.",
-  "engineering_relevance": "More reliable resource records can support wind and photovoltaic generation assessment when measurement outages make interpolation unsuitable.",
+  "key_insight": "One temporal fusion transformer per resource improves wind and irradiance gap filling over meteorological baselines, including when the input window is fully masked.",
+  "engineering_relevance": "Network-wide gap filling can improve the completeness of wind and solar resource records used in renewable-energy analysis.",
   "method": [
-    "Train one temporal fusion transformer per resource across a national station network.",
-    "Treat gaps as masked imputation, using learned station embeddings.",
-    "Supply ERA5 covariates for wind and CAMS satellite covariates for irradiance."
+    "Formulate missing measurements as masked imputation.",
+    "Use ERA5 reanalysis for wind and CAMS satellite retrievals for irradiance as covariates.",
+    "Train resource-specific network-wide transformers with learned station embeddings."
   ],
-  "evidence_signal": "Across 94 irradiance and 204 wind stations with 3,260 interior gaps, held-out fully masked-window skill scores were 0.46 for wind versus ERA5 and 0.24 for global and 0.36 for diffuse irradiance versus CAMS.",
-  "watch_item": "Transfer to unseen stations is uneven: wind skill falls from 0.47 to 0.06, while irradiance skill decreases from 0.23 to 0.18.",
+  "evidence_signal": "Across 204 wind and 94 irradiance stations with 3,260 interior gaps, held-out fully masked windows achieved skill scores of 0.46 for wind, 0.24 for global irradiance, and 0.36 for diffuse irradiance against their respective source baselines.",
+  "watch_item": "Transfer to unseen stations is resource-dependent: wind skill fell from 0.47 to 0.06, while irradiance skill declined from 0.23 to 0.18.",
   "hashtags": [
     "#TemporalFusionTransformer",
+    "#GapFilling",
     "#SolarIrradiance",
     "#WindEnergy",
-    "#GapFilling",
     "#RenewableEnergyAI"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer",
   "paper_date": "2026-12-21",
   "paper_category": "AI solar cells",
-  "generated_at": "2026-12-23T18:28:43",
+  "generated_at": "2026-12-24T18:08:09",
   "generator": "openai"
 }
