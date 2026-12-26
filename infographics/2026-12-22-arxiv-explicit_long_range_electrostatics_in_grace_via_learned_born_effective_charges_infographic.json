@@ -1,13 +1,13 @@
 {
-  "key_insight": "Adding explicit long-range electrostatics to GRACE improves transferability across system sizes and captures polar phonon behavior that short-range models miss.",
-  "engineering_relevance": "For solar-cell materials such as MAPbI₃, the approach supports more physically faithful atomistic simulations of electrostatic interactions and lattice dynamics.",
+  "key_insight": "Adding explicit long-range electrostatics to GRACE improves large-supercell transferability and recovers polar-material LO–TO phonon splitting that short-range models miss.",
+  "engineering_relevance": "For simulations of the solar-cell perovskite MAPbI₃, this approach supports more faithful electrostatic modeling rather than directly demonstrating improved device performance.",
   "method": [
-    "Learn atom-centered polarization contributions with GRACE.",
+    "Learn atom-centered polarization contributions within GRACE.",
     "Obtain Born effective charges by automatic differentiation and train against ab initio charge targets.",
-    "Use the learned quantities in a reciprocal-space Ewald term for long-range energy."
+    "Use the learned quantities in a reciprocal-space Ewald long-range energy term."
   ],
-  "evidence_signal": "Evaluations on solid and liquid NaCl, ZrO₂, H₂O, and MAPbI₃ show improved large-supercell transferability; explicit long-range modeling also recovers near-zone-center LO–TO phonon splitting.",
-  "watch_item": "Accurate Born effective charges benefit substantially from explicit ab initio charge labels, adding a training-data requirement beyond energies and forces.",
+  "evidence_signal": "Evaluations on solid and liquid NaCl, ZrO₂, H₂O, and MAPbI₃ show improved large-supercell transferability, while charge supervision improves Born effective charges and explicit electrostatics recovers LO–TO splitting.",
+  "watch_item": "The approach requires additional ab initio Born effective charge labels for its strongest charge accuracy; the abstract does not quantify labeling or runtime costs.",
   "hashtags": [
     "#MachineLearningPotentials",
     "#LongRangeElectrostatics",
@@ -21,6 +21,6 @@
   "paper_title": "Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges",
   "paper_date": "2026-12-22",
   "paper_category": "Perovskite Solar Cells",
-  "generated_at": "2026-12-25T18:09:02",
+  "generated_at": "2026-12-26T17:11:31",
   "generator": "openai"
 }
