@@ -1,19 +1,19 @@
 {
-  "key_insight": "Forecast-free online convex learning can match or outperform forecast-based microgrid scheduling when generation and demand create alternating energy surpluses and deficits.",
-  "engineering_relevance": "Campus and AI data center microgrids could reduce forecasting and optimization overhead while coordinating local generation and batteries to limit grid exchanges.",
+  "key_insight": "Forecast-free online convex learning can match or outperform forecast-based optimization for grid-exchange reduction in campus and AI data center microgrids under the tested conditions.",
+  "engineering_relevance": "Lightweight feedback control could reduce forecasting and optimization overhead when coordinating local generation and battery storage.",
   "method": [
-    "Use lightweight online convex learning with frequent feedback and no forecasts.",
+    "Use online convex learning to update control actions without forecasts.",
     "Benchmark against forecast-based, persistence-based, and perfect-information rolling-horizon MIQP controllers.",
     "Minimize squared grid exchange as a proxy for maximizing self-consumption."
   ],
-  "evidence_signal": "Tests using campus demand and PV data plus synthetic AI workloads found competitive performance: campus gains emerged when base generation reached median net demand, inference gains covered most tested conditions, and training results were comparable.",
-  "watch_item": "Results depend on operating conditions and include synthetic AI loads; perfect-information battery scheduling retains a hindsight advantage.",
+  "evidence_signal": "Tests using campus demand and PV data plus synthetic AI workloads found competitive performance, with campus gains emerging when base generation reached median net demand and more frequent feedback improving responses to short-term fluctuations.",
+  "watch_item": "Results depend on generation capacity, battery sizing, and workload characteristics; synthetic AI loads limit direct generalization to operational data centers.",
   "hashtags": [
-    "#OnlineConvexLearning",
     "#Microgrids",
+    "#OnlineConvexLearning",
+    "#EnergyManagement",
     "#AIDataCenters",
-    "#EnergyStorage",
-    "#EnergyManagement"
+    "#BatteryStorage"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "A Case for Forecast-Free Energy Management in Campus and AI Data Center Microgrids Using Online Convex Learning",
   "paper_date": "2026-12-24",
   "paper_category": "Device Optimization",
-  "generated_at": "2026-12-27T17:39:55",
+  "generated_at": "2026-12-28T21:51:51",
   "generator": "openai"
 }

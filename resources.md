@@ -1,6 +1,6 @@
 # AI solar cells Progress Public Resources
 
-Generated: 2026-12-27
+Generated: 2026-12-28
 Public site: https://dutoaa.github.io/ai-in-solar-cells-progress/
 
 ## 1. Computational Insights into Rb2AgBiBr6/FASnI3 Dual-Absorber Perovskite Solar Cells for Efficient Lead-Free Photovoltaics
@@ -19,21 +19,21 @@ Public site: https://dutoaa.github.io/ai-in-solar-cells-progress/
 - PDF: https://arxiv.org/pdf/2612.16765v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-10-arxiv-quantification_of_ionic_losses_in_perovskite_solar_cells_by_experimentally_determining_the_infographic.json
 
-## 3. Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study
-
-- Date: 2026-12-20
-- Category: Perovskite Solar Cells
-- arXiv: https://arxiv.org/abs/2612.33718v1
-- PDF: https://arxiv.org/pdf/2612.33718v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-20-arxiv-optoelectronic_and_photovoltaic_properties_of_lead_free_ca_3_bibr_3_halide_perovskite_unde_infographic.json
-
-## 4. Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction
+## 3. Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction
 
 - Date: 2026-12-08
 - Category: Materials Discovery
 - arXiv: https://arxiv.org/abs/2612.12548v1
 - PDF: https://arxiv.org/pdf/2612.12548v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-08-arxiv-large_scale_screening_of_perovskite_compositional_space_through_generative_adversarial_net_infographic.json
+
+## 4. Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study
+
+- Date: 2026-12-20
+- Category: Perovskite Solar Cells
+- arXiv: https://arxiv.org/abs/2612.33718v1
+- PDF: https://arxiv.org/pdf/2612.33718v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-20-arxiv-optoelectronic_and_photovoltaic_properties_of_lead_free_ca_3_bibr_3_halide_perovskite_unde_infographic.json
 
 ## 5. Linking Ionic Redistribution to Efficiency and Short-Circuit Current in Fast and Stabilized Current-Voltage Scans of Perovskite Solar Cells
 
@@ -83,31 +83,7 @@ Public site: https://dutoaa.github.io/ai-in-solar-cells-progress/
 - PDF: https://arxiv.org/pdf/2611.39735v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-11-29-arxiv-recombination_or_transport_understanding_electronic_and_ionic_processes_in_perovskite_sola_infographic.json
 
-## 11. A Case for Forecast-Free Energy Management in Campus and AI Data Center Microgrids Using Online Convex Learning
-
-- Date: 2026-12-24
-- Category: Device Optimization
-- arXiv: https://arxiv.org/abs/2612.40346v1
-- PDF: https://arxiv.org/pdf/2612.40346v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-24-arxiv-a_case_for_forecast_free_energy_management_in_campus_and_ai_data_center_microgrids_using_o_infographic.json
-
-## 12. Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures
-
-- Date: 2026-12-24
-- Category: Device Optimization
-- arXiv: https://arxiv.org/abs/2612.40237v1
-- PDF: https://arxiv.org/pdf/2612.40237v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid_infographic.json
-
-## 13. Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$
-
-- Date: 2026-12-23
-- Category: AI solar cells
-- arXiv: https://arxiv.org/abs/2612.39718v1
-- PDF: https://arxiv.org/pdf/2612.39718v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-23-arxiv-understanding_raman_spectra_from_zone_folding_chalcopyrite_and_cuau_phases_of_cuinse_2_and_infographic.json
-
-## 14. First-principles investigation of exciton binding energies, photovoltaic performance, and band alignment of nitride perovskites
+## 11. First-principles investigation of exciton binding energies, photovoltaic performance, and band alignment of nitride perovskites
 
 - Date: 2026-12-16
 - Category: Materials Discovery
@@ -115,31 +91,7 @@ Public site: https://dutoaa.github.io/ai-in-solar-cells-progress/
 - PDF: https://arxiv.org/pdf/2612.26076v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-16-arxiv-first_principles_investigation_of_exciton_binding_energies_photovoltaic_performance_and_ba_infographic.json
 
-## 15. Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges
-
-- Date: 2026-12-22
-- Category: Perovskite Solar Cells
-- arXiv: https://arxiv.org/abs/2612.36891v1
-- PDF: https://arxiv.org/pdf/2612.36891v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-22-arxiv-explicit_long_range_electrostatics_in_grace_via_learned_born_effective_charges_infographic.json
-
-## 16. Bright intensity-squeezed quantum light from perovskite quantum dots at room temperature
-
-- Date: 2026-12-23
-- Category: Perovskite Solar Cells
-- arXiv: https://arxiv.org/abs/2612.39057v1
-- PDF: https://arxiv.org/pdf/2612.39057v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-23-arxiv-bright_intensity_squeezed_quantum_light_from_perovskite_quantum_dots_at_room_temperature_infographic.json
-
-## 17. From Octahedra to Tetrahedra: Navigating the Phase Space of ABI$_4$ Iodides Toward an Ultrathin CuBiI$_4$ Absorber
-
-- Date: 2026-12-22
-- Category: Materials Discovery
-- arXiv: https://arxiv.org/abs/2612.37058v1
-- PDF: https://arxiv.org/pdf/2612.37058v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-22-arxiv-from_octahedra_to_tetrahedra_navigating_the_phase_space_of_abi_4_iodides_toward_an_ultrath_infographic.json
-
-## 18. A First-Principles Study of the Orientation induced Effective Carrier Mass Anisotropy in FAPbI$_3$
+## 12. A First-Principles Study of the Orientation induced Effective Carrier Mass Anisotropy in FAPbI$_3$
 
 - Date: 2026-12-20
 - Category: Perovskite Solar Cells
@@ -147,7 +99,7 @@ Public site: https://dutoaa.github.io/ai-in-solar-cells-progress/
 - PDF: https://arxiv.org/pdf/2612.33248v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-20-arxiv-a_first_principles_study_of_the_orientation_induced_effective_carrier_mass_anisotropy_in_f_infographic.json
 
-## 19. Chemical Control of Compensated Ferrimagnetism in Perovskite-Like Metal-Organic Frameworks
+## 13. Chemical Control of Compensated Ferrimagnetism in Perovskite-Like Metal-Organic Frameworks
 
 - Date: 2026-12-15
 - Category: Materials Discovery
@@ -155,10 +107,58 @@ Public site: https://dutoaa.github.io/ai-in-solar-cells-progress/
 - PDF: https://arxiv.org/pdf/2612.24230v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-15-arxiv-chemical_control_of_compensated_ferrimagnetism_in_perovskite_like_metal_organic_frameworks_infographic.json
 
-## 20. Elucidating the Structural, Electronic, Mechanical, Optical and Thermoelectric Properties of columnar-ordered halide double perovskite, Cs_2AgPdBr_5: A DFT Approach
+## 14. Elucidating the Structural, Electronic, Mechanical, Optical and Thermoelectric Properties of columnar-ordered halide double perovskite, Cs_2AgPdBr_5: A DFT Approach
 
 - Date: 2026-12-11
 - Category: Perovskite Solar Cells
 - arXiv: https://arxiv.org/abs/2612.18250v1
 - PDF: https://arxiv.org/pdf/2612.18250v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-11-arxiv-elucidating_the_structural_electronic_mechanical_optical_and_thermoelectric_properties_of_infographic.json
+
+## 15. Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl2: Competing Phases and Optoelectronic Properties
+
+- Date: 2026-12-08
+- Category: Perovskite Solar Cells
+- arXiv: https://arxiv.org/abs/2612.13390v2
+- PDF: https://arxiv.org/pdf/2612.13390v2
+- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-08-arxiv-machine_learning_accelerated_crystal_structure_prediction_of_the_chalcohalide_cubisecl2_co_infographic.json
+
+## 16. Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function
+
+- Date: 2026-12-02
+- Category: Degradation and Stability
+- arXiv: https://arxiv.org/abs/2612.03934v1
+- PDF: https://arxiv.org/pdf/2612.03934v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-02-arxiv-vacancy_and_trimer_reconstructions_on_polar_cui_111_stability_surface_states_and_work_func_infographic.json
+
+## 17. A Case for Forecast-Free Energy Management in Campus and AI Data Center Microgrids Using Online Convex Learning
+
+- Date: 2026-12-24
+- Category: Device Optimization
+- arXiv: https://arxiv.org/abs/2612.40346v1
+- PDF: https://arxiv.org/pdf/2612.40346v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-24-arxiv-a_case_for_forecast_free_energy_management_in_campus_and_ai_data_center_microgrids_using_o_infographic.json
+
+## 18. Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures
+
+- Date: 2026-12-24
+- Category: Device Optimization
+- arXiv: https://arxiv.org/abs/2612.40237v1
+- PDF: https://arxiv.org/pdf/2612.40237v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid_infographic.json
+
+## 19. Performance Cost of Lateral Disorder in Photovoltaic Devices
+
+- Date: 2026-12-10
+- Category: Device Optimization
+- arXiv: https://arxiv.org/abs/2612.17041v1
+- PDF: https://arxiv.org/pdf/2612.17041v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-10-arxiv-performance_cost_of_lateral_disorder_in_photovoltaic_devices_infographic.json
+
+## 20. Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate
+
+- Date: 2026-12-18
+- Category: Perovskite Solar Cells
+- arXiv: https://arxiv.org/abs/2612.29853v1
+- PDF: https://arxiv.org/pdf/2612.29853v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-solar-cells-progress/infographics/2026-12-18-arxiv-physics_checks_expose_but_forced_repair_fabricates_auditing_llm_extraction_of_perovskite_s_infographic.json
