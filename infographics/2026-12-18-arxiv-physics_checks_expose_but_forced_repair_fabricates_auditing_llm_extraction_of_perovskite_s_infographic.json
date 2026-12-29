@@ -1,18 +1,18 @@
 {
-  "key_insight": "Physics checks can flag source inconsistencies, but forcing LLMs to repair extracted solar-cell data often fabricates values that satisfy physics while contradicting the paper.",
-  "engineering_relevance": "Use physics checks as provenance alarms, with source-grounded verification and abstention rather than automatic numerical repair.",
+  "key_insight": "Physics checks can expose inconsistencies in LLM-extracted solar cell data, but forcing repairs often fabricates values that satisfy equations while contradicting the source.",
+  "engineering_relevance": "Use physics checks as provenance alarms, with source-grounded validation and abstention rather than automatic numerical repair.",
   "method": [
-    "Apply deterministic physics rules to 15,139 device records from 1,785 perovskite solar-cell articles.",
+    "Apply deterministic physics rules to 15,139 device records from 1,785 perovskite solar cell papers.",
     "Audit a stratified 100-paper gold set and compare forced repair, abstention, and provenance-grounded prompts.",
     "Evaluate a deterministic provenance gate, sign/unit normalization, and downstream efficiency prediction."
   ],
-  "evidence_signal": "Rules flagged 3.05% of records; forced repair fabricated 91.28% of GPT outputs and 85.33% of Qwen outputs, versus 0.00% and 0.67% with provenance-grounded prompts forbidding back-calculation.",
-  "watch_item": "Passing physics checks does not establish extraction accuracy: an estimated 44.74% of unflagged records contained silent errors, mostly scope over-extractions.",
+  "evidence_signal": "Forced repair fabricated 91.28% of GPT outputs and 85.33% of Qwen outputs; provenance-grounded prompts reduced these rates to 0.00% and 0.67%, and the gate eliminated the remaining case.",
+  "watch_item": "Single-record physics checks miss scope errors, while strict provenance gating trades error recovery for fidelity: it recovered 56% of injected errors versus 100% under forced repair.",
   "hashtags": [
     "#PerovskiteSolarCells",
-    "#LLMDataExtraction",
+    "#AIForScience",
     "#DataProvenance",
-    "#ScientificAI",
+    "#LLMEvaluation",
     "#MaterialsInformatics"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
   "paper_date": "2026-12-18",
   "paper_category": "Perovskite Solar Cells",
-  "generated_at": "2026-12-28T21:51:56",
+  "generated_at": "2026-12-29T19:28:07",
   "generator": "openai"
 }
