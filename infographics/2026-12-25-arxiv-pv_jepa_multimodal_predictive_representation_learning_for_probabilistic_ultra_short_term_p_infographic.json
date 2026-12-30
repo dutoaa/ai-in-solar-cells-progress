@@ -1,16 +1,16 @@
 {
-  "key_insight": "PV-JEPA forecasts ultra-short-term photovoltaic power and uncertainty by predicting multimodal latent representations rather than synthesizing future sky images.",
-  "engineering_relevance": "The framework could support grid dispatch with point forecasts and prediction intervals while avoiding pixel-level image reconstruction.",
+  "key_insight": "PV-JEPA forecasts near-term photovoltaic power and uncertainty by predicting multimodal latent representations rather than synthesizing future sky images.",
+  "engineering_relevance": "The framework targets PV variability relevant to grid dispatch while avoiding pixel-level reconstruction during forecasting.",
   "method": [
-    "Pretrain with CoMIX masking and separate encoders for sky images and power sequences.",
-    "Use horizon-queried cross-attention to fuse modalities and predict masked latent representations.",
-    "Freeze encoders and aggregation during fine-tuning; adapt the predictor and multi-quantile head to forecast future power."
+    "Pretrain separate sky-image and power encoders with cross-modal masking.",
+    "Use horizon-specific queries and cross-attention to fuse modalities and predict masked representations.",
+    "Freeze encoders and fusion during fine-tuning; adapt the predictor and multi-quantile head for point forecasts and prediction intervals."
   ],
   "evidence_signal": "On the SKIPP'D test split, PV-JEPA achieved pooled R² of 0.8927 across eight forecast steps, a skill score of 0.2833 versus persistence, and lower pooled RMSE than the compared fully supervised baselines.",
-  "watch_item": "The abstract reports one dataset's test split; transfer across sites and weather regimes, prediction-interval calibration, and deployment latency require further validation.",
+  "watch_item": "The abstract does not establish cross-site generalization or report prediction-interval calibration and measured computational savings.",
   "hashtags": [
-    "#SolarEnergy",
-    "#PVForecasting",
+    "#Photovoltaics",
+    "#SolarForecasting",
     "#MultimodalLearning",
     "#SelfSupervisedLearning",
     "#ProbabilisticForecasting"
@@ -21,6 +21,6 @@
   "paper_title": "PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting",
   "paper_date": "2026-12-25",
   "paper_category": "Device Optimization",
-  "generated_at": "2026-12-29T19:27:50",
+  "generated_at": "2026-12-30T18:54:47",
   "generator": "openai"
 }
